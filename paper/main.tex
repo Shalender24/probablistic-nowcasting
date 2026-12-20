@@ -1,0 +1,314 @@
+% Build:  latexmk -pdf main.tex     Figures: python figures.py     Tables: python analyze.py
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts,bm}
+\usepackage{graphicx}
+\usepackage{booktabs,multirow,array}
+\usepackage{balance}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+\hyphenation{now-cast-ing Conv-LSTM Earth-former spa-tio-tem-po-ral}
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother % \input is not expandable inside tabular
+\newcommand{\csi}[1]{\mathrm{CSI}_{#1}}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+
+\begin{document}
+
+\title{Probabilistic Spatiotemporal Nowcasting Under Geographic Domain Shift: A Multi-Region Pattern-Aware Study on SEVIR}
+
+\author{\IEEEauthorblockN{Shalender Bhandari}
+\IEEEauthorblockA{GACS-7203: Pattern Recognition\\
+The University of Winnipeg, Winnipeg, Canada}}
+
+\maketitle
+
+\begin{abstract}
+It has been proved that deep neural networks that predict storms and rainfall from radar images have a tendency to blur intense storm cores that matter most, and also these models are tested in same regions data which were used for training. In this project, I tried to fix both issues to some extent. In this project, Convolutional LSTM (ConvLSTM) is trained with mean absolute error, we have added an auxiliary pattern head that segments the storm mask (vertically integrated liquid VIL $\ge 74$), and  a spatial Gaussian latent head which add uncertainty to our forecast. We have repeated the same three steps against a transformer-based baseline model to compare it with our approach. All models are trained on SEVIR storm data from regions like Kansas, Colorado and Florida, and then tested the model on completely unseen regions like Iowa, North Carolina and Tennessee. As compared with the baseline model, our ConvLSTM approach raise the storm core critical success index (CSI) by 8.1% at 15 minutes and 11.9% at 60 minutes, while it lowered the false alarm ratio (FAR) by 26.9% and 10.1%. These gains hold across every target regions and on unseen test regions that don't overlap with the training data. The ablation study performed in the project also suggests that most of this improvement comes from the pattern head. Although adding the gaussian latent head improves the heavy core skill at 45-60 minutes, but its ensemble spread is only {VALUE} of the overall forecast error, making it somehow unusable as an uncertainty estimate, this happened most likely because the training objective never rewards spread. Whereas on the other hand, on the transformer model the pattern loss keeps the model from collapsing to an all zero forecast. Overall, the average skill is nearly the same in both the source and target regions.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Precipitation nowcasting, ConvLSTM, transformer, multi-task learning, domain shift, ensemble forecasting, SEVIR
+\end{IEEEkeywords}
+
+\section{Introduction}
+The term nowcasting means the prediction of the weather of a particular region for the next minutes to few hours. Real life critical decisions making during natural climates, aviation schedule control and urban drainage system all depend on these. For this type of model, the main source of information is weather radar images.  Operational systems have long extrapolated radar echoes along an estimated motion field~\cite{pulkkinen2019pysteps}. Whereas, Extrapolation moves storms well but cannot make them grow or decay~\cite{ritvanen2025cell}. On the other hand, deep learning instead treats the tasks as a video or next frame prediction, given that we have the past hours of radar frames~\cite{shi2015convolutional,wang2023predrnn,gao2022earthformer}.
+
+These models have two proven weaknesses. The first one is \emph{blur}. A storm in reality can evolve in several ways, and a network trained with a pixel wise loss is rewarded for a comparison between these pixels and this averaging makes the overall forecast smoother with lead time and intense cores fade with time~\cite{ravuri2021skilful,li2024precipitation}. And the second one is \emph{geographic domain shift}, generally models are trained and tested on the same area while during deployment occurs mostly on new unseen regions with different terrain, climate and storm types~\cite{lebedev2019precipitation,koh2021wilds}.
+
+In this project, we investigate whether two inexpensive additions to a standard network help with both the limitations of the model. The first is a \emph{pattern head}: besides the rain amount, the network must mark which pixels belong to a storm core. The second is a \emph{Gaussian latent variable}, which makes the forecast probabilistic. We add them one at a time to a ConvLSTM and to a small transformer based on Earthformer~\cite{gao2022earthformer}, train on three U.S. regions and test on three unseen regions. Which lead to four research questions:
+\begin{itemize}
+\item \textbf{RQ1 (transfer):} how much skill does a plain model lose in new regions?
+\item \textbf{RQ2 (value):} do the additions beat the plain model, and does this hold in every target region?
+\item \textbf{RQ3 (intensity and uncertainty):} do they help with heavy cores, and is the ensemble spread meaningful?
+\item \textbf{RQ4 (backbone):} do the same additions work on a different architecture?
+\end{itemize}
+
+Our contributions are as follows.
+\begin{itemize}
+\item A controlled ablation study of pattern supervision and latent noise on two backbones, evaluated on 2,634 forecast windows from 878 storms (training + Validation) in three target regions, with confidence intervals that respect the clustering of storms by day.
+\item Evidence that pattern supervision is the component that matters: it accounts for nearly all of the 8--12\% gain in storm-core skill, and it rescues a transformer that otherwise collapses.
+\item An analysis of two failure modes and their causes: latent noise that the network learns to ignore, and the all-zero forecast of the plain transformer.
+\item An audit of the geographic split, showing how much source and target storms overlap and that our conclusions survive when all overlap is removed.
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.97\textwidth]{fig_domain.pdf}
+\caption{Geographic transfer setting. (a) Models are trained and validated on the blue regions and tested on the red ones. (b) One SEVIR radar frame per region. Storm cores (VIL $\ge 74$) appear in dark blue, purple and red.}
+\label{fig:domain}
+\end{figure*}
+
+\section{Related Work}
+Deterministic nowcasting. We replaced matrix products of an LSTM with convolutions to preserve the spatial structure of memory in ConvLSTM~\cite{shi2015convolutional}. TrajGRU~\cite{shi2017trajgru} allows to follow movement in recurrent connections. PredRNN~\cite{wang2023predrnn} improved memory propagation. Earthformer~\cite{gao2022earthformer} is using self-attention within small space-time blocks (cuboids). They achieved good results on SEVIR~\cite{veillette2020sevir}.
+
+\textbf{Sharp and probabilistic nowcasting:} Avoid averaging effect by sampling (gen models). Adversarial methods: deep generative model for radar~\cite{ravuri2021skilful} or task segmented GAN for heavy rain~\cite{wang2023skillful}. NowcastNet~\cite{zhang2023nowcastnet} adds physical evolution. Diffusion models (newer)~\cite{li2024precipitation,yu2024diffcast}. These are much more involved to train. Otherwise, loss reweighting towards heavy rain~\cite{huang2023stamina}. Our pattern head is also in this vein but represents this as a second task.
+
+\textbf { Domain displacement. } The phenomenon of reduced performance under distribution shift is widely observed in machine learning~\cite { koh2021wilds }. Lebedev et al.~\cite { lebedev2019precipitation } made use of satellite data for forecast extension beyond radar coverage in nowcasting. FYI, we're aware of few studies that train a model in some regions and evaluate it in other regions. Also, to compare backbones with the same split.
+
+\section{Data and Transfer Protocol}
+\subsection{SEVIR radar data}
+SEVIR~\cite{veillette2020sevir} data is a set of storm events for the contiguous US. A storm event is a $384\times384$\,km box of data over a 4 hours period (5 minutes granularity) with 49 frames. From this data we consider the vertically integrated liquid (VIL) data that shows the mass of liquid water above every point in the column, encoded as an integer between 0 and 254, with 255 being the value for missing data. We downsample the frames to $256\times256$ pixels (1.5\,km/pixel), normalize the data by 254 and ignore the missing data for all loss and scores computations.
+Let $\mathbf X_t\in[0,1]^{H\times W}$ be the frame at step $t$, with $H=W=256$. From 12 input frames (one hour) the model predicts the next 12:
+\begin{equation}
+(\hat{\mathbf Y}_1,\dots,\hat{\mathbf Y}_{12})=f_\theta(\mathbf X_{t-11},\dots,\mathbf X_t),\quad \mathbf Y_k=\mathbf X_{t+k}.
+\end{equation}
+
+\subsection{Source and target regions}
+We associate the events corresponding to the NOAA storm reports with a region if the patch has a bounding box which is intersecting with the state bounding box. The \textbf{source} regions are Kansas, Colorado and Florida (900 events) and we divide the events in each region into two groups - 750 for training and 150 for validation. The \textbf{target} regions are Iowa, North Carolina and Tennessee (878 events) which we use only for testing (Fig.~\ref{fig:domain}). We define the training windows to begin every 6 frames. This gives 3750 samples. The validation and test windows begin every 12 frames. This gives 450 (for validation) and 2634 samples (for test). These are the number of samples which have non-overlapping forecast periods.
+\subsection{How separate are the regions?}
+\label{sec:audit}
+Patches are 384km wide and the regions are states so splitting by region doesn't guarantee that your test and training patches are on completely disjoint ground. We therefore went ahead and calculated the overlap of every test patch with every source patch in the native SEVIR projection. Of the 878 test events there are 73 (8.3%) that overlap a source event in both space and time meaning that part of the same storm was seen during training or model selection. More generally 661 of the test events (75%) have some ground in common with a training patch (usually one recorded on a different day). The same is true for the validation set: 39 of the 150 validation events overlap a training event in both space and time. We keep the full test set for the main results and re-run the key comparison on a number of stricter subsets in Section~\ref{sec:robust}.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{fig_architecture.pdf}
+\caption{ConvLSTM-PL, the full model. The blue parts form the baseline (ConvLSTM). Adding the orange pattern head gives ConvLSTM-P, and adding the red Gaussian latent gives ConvLSTM-PL. Each predicted frame is fed back through the spatial encoder.}
+\label{fig:arch}
+\end{figure*}
+
+\section{Method}
+\subsection{Three regimes}
+For each backbone we train three versions that differ only in the added parts: the \textbf{baseline}, trained with the rain loss alone; \textbf{-P}, with the pattern head; and \textbf{-PL}, with the pattern head and the latent variable. Persistence, which repeats the last observed frame, is the reference.
+
+\subsection{ConvLSTM backbone}
+The network (Fig.~\ref{fig:arch}) has an encoder--forecaster layout~\cite{shi2015convolutional}. Two strided convolutions reduce each frame to a $64\times64$ map with 64 channels. Three stacked ConvLSTM layers with 64 channels and $3\times3$ kernels read the 12 input frames, and a second stack, initialized with the first's states, produces one hidden map $\mathbf H_k$ per forecast step. Two transposed convolutions map $\mathbf H_k$ to $\hat{\mathbf Y}_k$ through a sigmoid, and $\hat{\mathbf Y}_k$ is re-encoded as the next input. The three versions have 1.83, 1.86, and 1.92 million parameters. 
+
+\subsection{Transformer backbone (EF-S)}
+We've got two other backbones. First, our own implementation of the cuboid-attention concept \cite{gao2022earthformer} (which we call EF-S to distinguish from their released model). We use 3D convolutions to get down to $64\times64$ 64-channel inputs across 6 time steps. We have 4 encoder and 4 decoder blocks, using self-attention over cuboids of $2\times4\times4$ tokens. We also add a global pooled vector to each token. Then we use transposed 3-D convs to get all 12 frames at once. Note that we clamp the rain value to $[0,1]$ (important, see Section~\ref{sec:collapse}). All of these use 0.81M parameters (even when some modules are unused for simpler versions).
+
+\subsection{Pattern supervision}
+The pattern head is a second decoder that outputs, for each pixel, the probability $\hat M$ of belonging to a storm core. Its target is obtained from the data at no labeling cost:
+\begin{equation}
+M_{k,i,j}=\mathbb I\left[\,Y_{k,i,j}\ge \tfrac{74}{254}\,\right].
+\end{equation}
+For the ConvLSTM, the pattern loss is the sum of binary cross-entropy (BCE) and soft Dice loss~\cite{milletari2016vnet}, $\mathcal L_{\text{pat}}=\mathcal L_{\text{BCE}}+\mathcal L_{\text{Dice}}$, with
+\begin{equation}
+\mathcal L_{\text{Dice}}=1-\frac{2\sum \hat M M+1}{\sum \hat M+\sum M+1},
+\end{equation}
+where sums run over valid pixels and all 12 steps of a sample. BCE scores pixels one by one and is dominated by background. Dice scores the overlap of the two regions, so small storms still count. EF-S uses Dice only.
+
+\begin{table*}[t]
+\centering
+\caption{Results on all 2,634 target windows (Iowa, North Carolina, Tennessee). Columns give lead time in minutes. Bold: best value at the printed precision. EF-S never predicts rain, so its FAR is undefined.}
+\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{2.75pt}
+\begin{tabular}{@{}l cccc cccc cccc cccc cccc@{}}
+\toprule
+& \multicolumn{4}{c}{CSI$_{16}$ $\uparrow$} & \multicolumn{4}{c}{CSI$_{74}$ $\uparrow$} & \multicolumn{4}{c}{CSI$_{133}$ $\uparrow$} & \multicolumn{4}{c}{FAR$_{74}$ $\downarrow$} & \multicolumn{4}{c}{MAE $\downarrow$}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}\cmidrule(lr){14-17}\cmidrule(l){18-21}
+Model & 15 & 30 & 45 & 60 & 15 & 30 & 45 & 60 & 15 & 30 & 45 & 60 & 15 & 30 & 45 & 60 & 15 & 30 & 45 & 60\\
+\midrule
+\tabinput{tables/main.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_lead.pdf}
+\caption{Skill against lead time on the target regions. Color shows the training regime and line style the backbone (solid: ConvLSTM, dashed: EF-S). Higher is better in (a) and (b), lower in (c) and (d).}
+\label{fig:lead}
+\end{figure*}
+
+\subsection{Gaussian latent variable}
+In ConvLSTM-PL, two convolutions predict from $\mathbf H_k$ the mean and log-variance of a $16\times64\times64$ latent map, which is sampled with the reparameterization trick~\cite{kingma2014vae} and concatenated with $\mathbf H_k$ before both heads:
+\begin{equation}
+\mathbf z_k=\bm\mu_k+\bm\sigma_k\odot\bm\epsilon,\quad \bm\epsilon\sim\mathcal N(\mathbf 0,\mathbf I).
+\label{eq:z}
+\end{equation}
+A Kullback--Leibler (KL) term pulls the latent toward $\mathcal N(\mathbf 0,\mathbf I)$. EF-S-PL uses a conditional variational design instead: a prior $p(\mathbf z\,|\,\mathbf X)$ is matched to a posterior $q(\mathbf z\,|\,\mathbf X,\mathbf Y)$ that sees the future during training, and forecasts sample from the prior.
+
+\subsection{Training objective}
+With masked mean absolute error (MAE) as the rain loss, the full objective is
+\begin{equation}
+\mathcal L=\mathcal L_{\text{MAE}}+\lambda\,\mathcal L_{\text{pat}}+\beta(e)\,D_{\text{KL}},\qquad \lambda=0.5,
+\label{eq:loss}
+\end{equation}
+where $\beta$ grows linearly over the first 10 epochs $e$ to $5\times10^{-4}$ (ConvLSTM) or $10^{-3}$ (EF-S).
+
+\section{Experimental Setup}
+\textbf{Training}. Batch size is 4 for all experiments. Random seed is 42. Gradient clipping is 1.0. ConvLSTM is trained with Adam optimizer, lr=$10^{-3}$, weight decay $=10^{-4}$. Training is stopped after 20 epochs without validation loss improvement. EF-S is trained with AdamW, lr=$3\times10^{-4}$, weight decay$=10^{-2}$, cosine decay, patience=15. Training is performed in 16 bit precision on an NVIDIA H100 slice. Each model is trained only once.
+
+\textbf{Metrics}. Let $\tau$ be the threshold. We define a hit, a miss or a false alarm for each valid pixel where rain is predicted/observed and where rain is forecasted. We provide the critical success index~\cite{schaefer1990csi}, $\csi{\tau}=\text{hits}/(\text{hits}+\text{misses}+\text{false alarms})$, the false alarm ratio $\mathrm{FAR}_\tau=\text{false alarms}/(\text{hits}+\text{false alarms})$ and the MAE of normalized VIL. We consider thresholds 16 (any rain), 74 (storm core), 133 (heavy core). We average scores by window and lead time. We divide by zero when the ratio denominator is empty. For the ConvLSTM-PL forecast, we consider the mean of the latent. For the EF-S-PL forecast, we consider the mean of 10 samples. We also provide the continuous ranked probability score (CRPS)~\cite{gneiting2007proper} and the spread--skill ratio for ensemble forecasts. The spread--skill ratio is the root mean ensemble variance (corrected for 10 members) divided by the RMSE of ensemble mean. A ratio equals to one means the ensemble is calibrated~\cite{fortin2014spread}.
+
+\textbf{Uncertainty in the comparison}. Storms occurring the same day are not independent. To obtain the 95\% CIs for the relative differences between a couple of models, we average over the 3 windows for each event, and bootstrap over the 376 test days (10000 resamples). These CIs take into account the choice of storms but not the randomness of the training.
+
+\textbf{Reproducibility}. All scores below are obtained by re-running all six checkpoints over all the windows.
+% They are within @@REPRO of the metrics logged on the training cluster for all Table~\ref{tab:main} averages.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_maps.pdf}
+\caption{Forecasts for one target storm, chosen automatically as the window whose ConvLSTM-PL gain at 60 minutes is closest to the median. Black contours mark the observed storm core. EF-S is omitted because its forecast is zero everywhere.}
+\label{fig:maps}
+\end{figure*}
+
+\section{Results}
+\subsection{Overall skill in unseen regions (RQ2)}
+Summary results are in Table~\ref{tab:main} and Fig.~\ref{fig:lead}: all extended ConvLSTM models beat the baseline in $\csi{74}$, FAR and MAE at every lead time, with $\csi{74}$ rising from 0.523 (baseline) to 0.570 (P) and 0.572 (PL) at 30 minutes, and from 0.389 to 0.438 and 0.436 at 60 minutes (persistence: 0.358 and 0.232).
+
+Table~\ref{tab:paired} shows paired differences. Relative to the baseline, ConvLSTM-PL improves $\csi{74}$ by 8.1\%, 9.4\%, 10.5\% and 11.9\% at the four lead times and wins on 96\% of storms at 30 minutes and 83\% at 60. The source of the gain changes with lead time. At 15 minutes the probability of detection is unchanged (difference $-0.1\%$, CI $-0.5$ to $+0.3$) while FAR falls by 27\%: the pattern head mainly removes rain that should not be there. By 60 minutes detection is also higher, by 5.9\%.
+
+\textbf{The pattern head does most of the work.} ConvLSTM-P and ConvLSTM-PL differ only by less than 0.6\% in $\csi{74}$ at every lead time, a small fraction of their lead over the baseline. Though the latent variable contributes elsewhere: at 60 minutes it lowers FAR by a further 6.8\% and raises $\csi{133}$ by 21\%, at the cost of a 2\% higher MAE at 30--45 minutes.
+
+\begin{table}[t]
+\centering
+\caption{Paired relative differences (\%) between ConvLSTM regimes on 878 target storms, with 95\% day-clustered bootstrap CIs. Positive is better for CSI, negative for FAR.}
+\label{tab:paired}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+& Metric & +30 min & +60 min\\
+\midrule
+\tabinput{tables/paired.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Transfer across regions (RQ1)}
+Table~\ref{tab:region} and Fig.~\ref{fig:region} separate the regions. Both extended ConvLSTM models beat the baseline in all three target regions. North Carolina is the hardest target, and Colorado is the hardest region overall even though it is in the training set.
+
+% @@GAPTEXT
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_region.pdf}
+\caption{Storm-core skill by region. Source regions (white) are scored on validation storms and target regions (shaded) on test storms.}
+\label{fig:region}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{CSI$_{74}$ by target region (number of storms) and lead time.}
+\label{tab:region}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lc cccc cc@{}}
+\toprule
+& & & \multicolumn{3}{c}{ConvLSTM} & \multicolumn{2}{c}{EF-S}\\
+\cmidrule(lr){4-6}\cmidrule(l){7-8}
+Region & min & Pers. & base & P & PL & P & PL\\
+\midrule
+\tabinput{tables/region.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Robustness to geographic overlap}
+\label{sec:robust}
+Table~\ref{tab:overlap} repeats the main comparison on stricter subsets.
+
+\begin{table}[t]
+\centering
+\caption{Relative gain (\%) of ConvLSTM-PL over the baseline in CSI$_{74}$, with 95\% CI, as the split is made stricter.}
+\label{tab:overlap}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrcc@{}}
+\toprule
+Test subset & Storms & +30 min & +60 min\\
+\midrule
+\tabinput{tables/overlap.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Heavy cores and blur (RQ3)}
+All models generally lose skill quickly as intensity rises (Table~\ref{tab:main}). At 60 minutes $\csi{133}$ is 0.115 for ConvLSTM-PL, 0.099 for the baseline and 0.095 for ConvLSTM-P, whose difference from the baseline is not much significant (Table~\ref{tab:paired}). Pattern supervision at VIL 74 sharpens the outline of the core but says nothing about how intense its interior is.
+
+% @@BLUR
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_blur.pdf}
+\caption{Loss of detail and intensity on the target regions. (a) Spatial power at 60 minutes relative to observations; values below one mean missing variability at that scale. (b) Predicted area with VIL $\ge133$ relative to the observed area.}
+\label{fig:blur}
+\end{figure}
+
+\subsection{Storm objects}
+We also compared the pattern heads of the two extended ConvLSTM models as object detectors (Table~\ref{tab:object}). Connected regions of at least 10 pixels are matched greedily by centroid distance, up to 50 pixels (75\,km). Both models predict only about a third of the observed number of objects at 30 minutes and a sixth at 60, because small cells vanish or merge. ConvLSTM-P has the higher object CSI at 30 minutes. ConvLSTM-PL places matched objects more accurately, with an area error 32\% smaller at 60 minutes.
+
+\begin{table}[t]
+\centering
+\caption{Object-based verification of the pattern head on target storms (VIL $\ge 74$, mean per frame).}
+\label{tab:object}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{+30 min} & \multicolumn{2}{c}{+60 min}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+& P & PL & P & PL\\
+\midrule
+Predicted objects (observed: 20.7 / 20.2) & \textbf{7.21} & 6.84 & 3.43 & \textbf{3.57}\\
+False-alarm objects & 0.38 & \textbf{0.33} & \textbf{0.16} & 0.19\\
+Object CSI & \textbf{.338} & .321 & .184 & \textbf{.187}\\
+Centroid error of matches (pixels) & 8.64 & \textbf{8.05} & 12.07 & \textbf{11.69}\\
+Area error of matches (pixels) & 897 & \textbf{819} & 2252 & \textbf{1542}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Is the ensemble spread useful? (RQ3)}
+\label{sec:spread}
+% @@SPREADTEXT
+
+That is because of the objective. In ConvLSTM-PL, the latent is only sampled from $\mathbf H_k$ and each sample is penalized by its distance to the unique future seen. The distance will be minimal when all samples are equal to the unique best point forecast of the given input. This means that noise can only have a negative effect and needs to be minimized. As we see in 60 test storm measurements where the mean $\bm\sigma$ is 0.80 (close to the prior), where the decoder weights for $\mathbf z$ are half the size of those for $\mathbf H_k$ and the sampling only shifts the forecast on average by 0.6 VIL units, it's similar to the latent collapse effect observed for variational autoencoders \cite{lucas2019collapse}. While in EF-S-PL the posterior contains information about the real future and thus the decoder has a motive to apply $\mathbf z$, it's at the cost of not being able to use it in the same way it is trained, because at the chosen epoch we get the MAE of 0.012 in training (where we have the posterior) and 0.049 in validation (where we do not).
+
+\subsection{The same additions on a transformer (RQ4)}
+\label{sec:collapse}
+Without pattern loss, EF-S would always predict 0 and the MAE during validation remains 0.1003 starting from the 1st epoch (Fig.~\ref{fig:training}). This happens for two reasons: (1) most pixels have a small/null amount of rain so decreasing the MAE in the beginning goes in the direction of 0. (2) The output is bounded to $[0,1]$ so the gradient of that is zero for negative numbers. When everything is negative, there is no gradient in the rain loss so the model is stuck. This is validated by the saved checkpoint where we see that all the raw outputs are negative (max=-0.085) for 60 random target storms. The pattern head has a sigmoid at the end and uses the same decoder. So the gradient is always propagated to the shared features and this prevents the model to get into that problem. So it seems that it's a problem with the output layer. Not with cuboid attention. (Or maybe something with a sigmoid output like the ConvLSTM output would prevent that, but we didn't try.)
+
+When we have pattern loss, EF-S-P can get a $\csi{74}$ of 0.649 at 15 minutes. That's better than the ConvLSTM baseline (0.623). It has the smallest MAE of all models (0.0302). For less than half the number of parameters. But the skill decreases faster. At 60 minutes we have 0.321 for EF-S-P while we have 0.436 for ConvLSTM-PL. EF-S directly outputs all frames simultaneously from 6 coarse time steps. That could explain why the skill decreases faster. Adding the latent variable decreases the mean prediction accuracy for all time steps.
+% But improves the CRPS from 0.0671 to @@CRPS at 60 minutes.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_training.pdf}
+\caption{Validation MAE during training. Triangles mark the selected epochs, chosen by total validation loss. EF-S without the pattern loss is stuck at the all-zero forecast.}
+\label{fig:training}
+\end{figure}
+
+\section{Discussion}
+\textbf{Why does having a redundant task helps?} The storm core mask is a function of the rain. So no additional info comes from pattern head. But the gradient changes. MAE, a pixel error in the boundary of core is treated as same as a pixel error in light rain. With the mask loss, the learning focus on the boundary. And with Dice term, we make sure the small core is not overwhelmed by background. From validation curves (Fig~\ref{fig:training}a) we see another effect that the pattern loss gives lower and more stable MAE on validation. Thus the auxiliary task may be a regularizer as well.
+\textbf{What does the small transfer gap mean?} We anticipated an increase in cost for new regions. The reasons might be: (1) Because source regions are varied: having learned dry high plains storms and humid coastal storms may capture a lot of what goes on in Iowa, Tennessee and so forth. (2) Only one normalized value from one national radar product is used, so no change of sensor. (3) Based on Section~\ref{sec:audit} the regions are not as separated as one might think. Don't extrapolate to other countries, radar systems or climates.
+
+\textbf{Practical reading.} For a deterministic forecast, the pattern head is worth adding: it costs 1.8\% more parameters and no labels. The latent variable as trained here should not be presented to users as uncertainty.
+
+\textbf{Limitations.} (i) All the models were trained only once. So the differences, such as between ConvLSTM-P and ConvLSTM-PL, could be affected by seed. (ii) For the same stopping criteria, baseline model's best epoch was 5 while it is 25 and 30 for the rest. This might be part of the reason for the gap. (iii) EF-S is very small. It is not the published Earthformer, and we don't claim anything for the Earthformer model. (iv) Two backbones have different pattern losses, latent structures, optimizers etc. It's more reliable to make the comparisons within the same backbone rather than across backbones. (v) Persistence vs. Ours. Not optical-flow extrapolation~\cite{pulkkinen2019pysteps}. (vi) Only VIL as input. Satellite images, terrain, wind might be helpful for storm growth.
+
+\section{Conclusion}
+We included a storm-core supervision and Gaussian latent variable in two nowcasting networks and evaluated them in non-trained U.S. regions. Providing storm-core position to the network turns out to be a cheap and robust signal. The storm-core CSI increased by 8-13\%, false alarms were reduced, it worked for all target regions, and it prevented a small transformer from collapsing. The new regions had comparable, on average, skills to the source regions. The latent variable helped improve long-lead heavy cores. The resulting ensemble, however, was too narrow by a large margin. There was no demand for ensemble spread in the loss. So the next steps are clear: train an ensemble using proper score (CRPS for instance) or diffusion model~\cite{yu2024diffcast}, supervise multiple intensity levels simultaneously, re-train using multiple seeds, and evaluate on split with disjoint ground and larger climate differences.
+
+We included storm-core supervision and a Gaussian latent variable in two nowcasting networks and evaluated them in non-trained regions of the U.S. Providing storm-core position to the network turned out to be a cheap and robust signal. It increased storm-core CSI by 8-13\% and reduced false alarms. It worked for all target regions and prevented a small transformer from collapsing. The skills in the new regions were comparable on average to the source regions. The latent variable helped in improving long-lead heavy cores. However, the resulting ensemble was too narrow by a large margin. There was no demand for ensemble spread in the loss. The next steps are clear: train the ensemble using proper score (e.g. CRPS), or diffusion model~\cite{yu2024diffcast}. Supervise multiple intensity levels simultaneously. Re-train using multiple seeds. Evaluate on a split with disjoint ground and larger climate differences.
+
+\section*{Acknowledgment}
+The author thanks Dr.\ Camilo E.\ Valderrama, instructor of GACS-7203. Model training used GPU resources of the Digital Research Alliance of Canada.
+
+\balance
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

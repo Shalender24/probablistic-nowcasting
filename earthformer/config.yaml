@@ -1,0 +1,51 @@
+# Earthformer with Probabilistic Latent CVAE Configuration
+
+experiment:
+  name: "earthformer_probabilistic_kansas"
+  description: "Space-Time Cuboid Transformer with Latent CVAE and Multi-Task Pattern Supervision"
+  seed: 42
+
+data:
+  h5_path: "data/processed/vil_fast_256.h5"
+  manifest_train: "manifests/source_train.csv"
+  manifest_val: "manifests/source_val.csv"
+  manifest_test: "manifests/target_test.csv"
+  input_frames: 12
+  forecast_frames: 12
+  img_size: [256, 256]
+  train_stride: 6       # 5 sequences per event
+  eval_stride: 12       # 2 clean non-overlapping sequences per event
+  pattern_threshold: 74 # ~35 dBZ convective storm core boundary
+
+model:
+  in_frames: 12
+  forecast_frames: 12
+  in_channels: 1
+  base_dim: 64
+  latent_dim: 32
+  enc_depth: 4
+  dec_depth: 4
+  cuboid_size: [2, 4, 4]
+
+loss:
+  lambda_pattern: 0.5
+  beta_kl_target: 0.001
+  kl_warmup_epochs: 10
+
+training:
+  batch_size: 4         # Ideal for H100 1g.10gb (use 2 on 8GB VRAM)
+  num_workers: 2
+  epochs: 50
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  patience: 15          # Early stopping patience on validation loss
+  precision: "bf16"     # "bf16" for H100, "fp16" for RTX GPU, "fp32" for CPU
+  gradient_clip: 1.0
+  checkpoint_dir: "outputs/checkpoints/earthformer_probabilistic"
+  log_dir: "outputs/logs/earthformer_probabilistic"
+
+evaluation:
+  ensemble_samples: 10  # Monte Carlo realizations (K=10)
+  thresholds: [16, 74, 133] # VIL thresholds (Light rain, ~35 dBZ, Severe)
+  lead_times: [2, 5, 8, 11] # Frame indices representing +15, +30, +45, +60 minutes
+  save_dir: "outputs/figures/earthformer_probabilistic"

@@ -1,0 +1,37 @@
+# Experiment E1: Standard ConvLSTM Forecaster (Baseline)
+
+experiment:
+  id: "E1_convlstm_baseline"
+  description: "Standard ConvLSTM forecaster with no explicit pattern supervision"
+  seed: 42
+
+data_config: "configs/data.yaml"
+
+model:
+  name: "ConvLSTMForecaster"
+  input_frames: 12
+  forecast_frames: 12
+  in_channels: 1
+  hidden_dims: [64, 64, 64]
+  kernel_size: [3, 3]
+  use_pattern_branch: false   # Baseline: forecast head only
+
+training:
+  batch_size: 4
+  num_workers: 4
+  epochs: 100
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 20              # Early stopping based on source validation loss
+  loss: "masked_mae"          # Masked MAE on valid pixels
+  use_scheduler: false      # Set to false to prevent LR from degrading; or true to enable decay
+  lr_factor: 0.5            # Multiplicative factor if scheduler is enabled
+  lr_patience: 5            # Epochs without improvement before LR reduction
+  min_lr: 0.0001            # Learning rate floor so LR never drops below this value
+  checkpoint_dir: "outputs/checkpoints/E1_baseline"
+  log_dir: "outputs/logs/E1_baseline"
+
+evaluation:
+  lead_times: [2, 5, 8, 11]   # Lead times in 0-indexed frames: +15, +30, +45, +60 minutes
+  save_figures: true
+  figures_dir: "outputs/figures/E1_baseline"

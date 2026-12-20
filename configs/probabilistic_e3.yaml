@@ -1,0 +1,44 @@
+# Experiment E3: Probabilistic ConvLSTM Forecaster with Gaussian Latent Head
+
+experiment:
+  id: "E3_probabilistic"
+  description: "Probabilistic ConvLSTM with Gaussian latent noise injection and dual forecast/pattern heads"
+  seed: 42
+
+data_config: "configs/data.yaml"
+
+model:
+  name: "ProbabilisticPatternForecaster"
+  input_frames: 12
+  forecast_frames: 12
+  in_channels: 1
+  hidden_dims: [64, 64, 64]
+  kernel_size: [3, 3]
+  use_pattern_branch: true    # Enable auxiliary storm segmentation head
+  use_probabilistic: true     # Enable Gaussian latent noise injection
+  latent_channels: 16         # Spatial latent dimension
+
+training:
+  batch_size: 4
+  num_workers: 4
+  epochs: 100
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 20
+  use_scheduler: false        # Set to false to prevent LR from degrading; or true to enable decay
+  lr_factor: 0.5              # Multiplicative factor if scheduler is enabled
+  lr_patience: 5              # Epochs without improvement before LR reduction
+  min_lr: 0.0001              # Learning rate floor so LR never drops below this value
+  warmup_epochs: 10           # Linear beta-annealing warmup for KL divergence
+  loss_weights:
+    forecast: 1.0             # Masked MAE
+    pattern: 0.5              # Masked BCE + Soft Dice
+    kl: 0.0005                # Target spatial KL divergence weight
+  checkpoint_dir: "outputs/checkpoints/E3_probabilistic"
+  log_dir: "outputs/logs/E3_probabilistic"
+
+evaluation:
+  lead_times: [2, 5, 8, 11]   # Lead times in 0-indexed frames: +15, +30, +45, +60 minutes
+  num_ensemble_samples: 10    # Monte Carlo ensemble size at inference
+  save_figures: true
+  figures_dir: "outputs/figures/E3_probabilistic"

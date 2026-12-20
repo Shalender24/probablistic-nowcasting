@@ -1,0 +1,39 @@
+# Experiment E2: Pattern-Aware ConvLSTM Forecaster
+
+experiment:
+  id: "E2_pattern_aware"
+  description: "ConvLSTM with dual forecast and pattern segmentation heads"
+  seed: 42
+
+data_config: "configs/data.yaml"
+
+model:
+  name: "PatternAwareForecaster"
+  input_frames: 12
+  forecast_frames: 12
+  in_channels: 1
+  hidden_dims: [64, 64, 64]
+  kernel_size: [3, 3]
+  use_pattern_branch: true    # Enable auxiliary storm segmentation head
+
+training:
+  batch_size: 4
+  num_workers: 4
+  epochs: 100
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 20            # Early stopping based on source validation loss
+  use_scheduler: false    # Set to false to prevent LR from degrading; or true to enable decay
+  lr_factor: 0.5          # Multiplicative factor if scheduler is enabled
+  lr_patience: 5          # Epochs without improvement before LR reduction
+  min_lr: 0.0001          # Learning rate floor so LR never drops below this value
+  loss_weights:
+    forecast: 1.0             # Masked MAE
+    pattern: 0.5              # Masked BCE + Soft Dice
+  checkpoint_dir: "outputs/checkpoints/E2_pattern_aware"
+  log_dir: "outputs/logs/E2_pattern_aware"
+
+evaluation:
+  lead_times: [2, 5, 8, 11]   # Lead times in 0-indexed frames: +15, +30, +45, +60 minutes
+  save_figures: true
+  figures_dir: "outputs/figures/E2_pattern_aware"

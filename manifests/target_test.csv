@@ -1,0 +1,879 @@
+event_id,h5_index,region
+S693411,96,Iowa
+S693426,69,North Carolina
+S693691,80,Tennessee
+S694335,83,Tennessee
+S694445,102,Iowa
+S694450,113,Iowa
+S694467,88,Iowa
+S694474,109,Iowa
+S695363,67,Tennessee
+S697577,75,North Carolina
+S697738,358,North Carolina
+S698027,424,Iowa
+S698126,73,North Carolina
+S698178,367,North Carolina
+S699043,356,North Carolina
+S699561,369,North Carolina
+S700279,94,Iowa
+S700326,437,Iowa
+S700342,68,Tennessee
+S700472,74,Tennessee
+S700591,387,North Carolina
+S700638,93,Iowa
+S701261,370,North Carolina
+S702356,327,North Carolina
+S702573,328,North Carolina
+S702605,302,Tennessee
+S702610,359,North Carolina
+S703235,105,Iowa
+S703417,76,North Carolina
+S703457,99,Iowa
+S704340,107,Iowa
+S704753,77,North Carolina
+S704755,86,North Carolina
+S704783,70,North Carolina
+S705069,72,North Carolina
+S705399,97,Iowa
+S705462,403,Iowa
+S705932,103,Iowa
+S705998,365,North Carolina
+S706130,95,Iowa
+S706232,445,Iowa
+S706342,100,Iowa
+S706519,71,North Carolina
+S706556,112,Iowa
+S706671,87,North Carolina
+S707158,82,North Carolina
+S707246,394,North Carolina
+S707677,78,Tennessee
+S707910,313,Tennessee
+S708419,431,Iowa
+S708533,408,Iowa
+S708557,426,Iowa
+S708564,417,Iowa
+S708597,438,Iowa
+S708647,319,North Carolina
+S708687,324,North Carolina
+S708708,393,North Carolina
+S708903,398,Iowa
+S708948,79,North Carolina
+S709326,322,Tennessee
+S709330,330,Tennessee
+S709968,446,Iowa
+S710062,101,Iowa
+S710140,85,North Carolina
+S710154,84,North Carolina
+S710328,81,North Carolina
+S710355,410,Iowa
+S710514,111,Iowa
+S711491,337,North Carolina
+S711519,421,Iowa
+S711980,334,North Carolina
+S711984,355,North Carolina
+S712004,357,Tennessee
+S712119,310,Tennessee
+S712121,323,Tennessee
+S712142,301,Tennessee
+S712144,303,Tennessee
+S712152,344,Tennessee
+S712391,106,Iowa
+S712445,89,Iowa
+S712492,90,Iowa
+S712497,104,Iowa
+S712512,98,Iowa
+S712641,418,Iowa
+S713303,362,Tennessee
+S713338,349,Tennessee
+S713497,428,Iowa
+S713505,347,North Carolina
+S713556,317,North Carolina
+S713618,384,North Carolina
+S713927,376,North Carolina
+S713937,419,Iowa
+S714040,405,Iowa
+S714069,436,Iowa
+S714079,422,Iowa
+S714147,429,Iowa
+S714156,425,Iowa
+S714243,395,North Carolina
+S714311,307,North Carolina
+S714619,309,North Carolina
+S714657,348,North Carolina
+S714671,439,Iowa
+S714684,401,Iowa
+S714698,360,North Carolina
+S714757,374,North Carolina
+S714807,382,North Carolina
+S715150,335,North Carolina
+S715211,388,North Carolina
+S715243,414,Iowa
+S715350,441,Iowa
+S715361,443,Iowa
+S715445,368,North Carolina
+S715503,321,North Carolina
+S715539,407,Iowa
+S715549,329,North Carolina
+S715594,412,Iowa
+S716031,440,Iowa
+S716062,363,North Carolina
+S716429,343,North Carolina
+S716634,352,North Carolina
+S716754,320,North Carolina
+S716897,380,North Carolina
+S716932,110,Iowa
+S717083,108,Iowa
+S717198,396,North Carolina
+S717216,304,North Carolina
+S717284,373,North Carolina
+S717337,416,Iowa
+S717437,430,Iowa
+S717508,433,Iowa
+S717523,434,Iowa
+S717544,420,Iowa
+S717564,385,North Carolina
+S717593,318,Tennessee
+S717663,372,Tennessee
+S717685,91,Iowa
+S717797,346,Tennessee
+S717987,361,North Carolina
+S718257,423,Iowa
+S718281,404,Iowa
+S718377,386,North Carolina
+S718422,435,Iowa
+S718633,333,Tennessee
+S718866,383,North Carolina
+S718945,427,Iowa
+S719332,366,North Carolina
+S719397,402,Iowa
+S719409,415,Iowa
+S719422,400,Iowa
+S719568,377,North Carolina
+S719679,354,Tennessee
+S719854,315,Tennessee
+S719872,409,Iowa
+S719890,442,Iowa
+S719976,397,North Carolina
+S720162,444,Iowa
+S720194,339,North Carolina
+S720484,371,North Carolina
+S720524,341,North Carolina
+S720590,92,Iowa
+S720712,413,Iowa
+S720751,390,North Carolina
+S720820,375,North Carolina
+S720904,306,North Carolina
+S720910,364,Tennessee
+S720935,406,Iowa
+S721031,305,North Carolina
+S721106,447,Iowa
+S721123,432,Iowa
+S721173,314,North Carolina
+S721285,411,Iowa
+S721314,448,Iowa
+S721595,399,Iowa
+S722053,312,North Carolina
+S722089,331,North Carolina
+S722378,391,North Carolina
+S722619,353,North Carolina
+S722779,392,North Carolina
+S723085,326,North Carolina
+S723675,351,North Carolina
+S724172,345,Tennessee
+S724437,342,Tennessee
+S724587,311,North Carolina
+S724743,379,North Carolina
+S724744,381,North Carolina
+S724893,378,North Carolina
+S725076,308,North Carolina
+S725749,336,Tennessee
+S726339,332,North Carolina
+S726668,340,North Carolina
+S726676,325,Tennessee
+S727603,316,Tennessee
+S727793,350,North Carolina
+S730108,338,Tennessee
+S730443,701,North Carolina
+S732627,751,North Carolina
+S732676,389,North Carolina
+S732928,758,North Carolina
+S734108,673,Tennessee
+S734494,799,North Carolina
+S735055,720,North Carolina
+S735100,672,North Carolina
+S735104,766,North Carolina
+S736588,714,North Carolina
+S736727,782,North Carolina
+S737567,807,North Carolina
+S738334,710,Tennessee
+S738683,742,North Carolina
+S738786,679,North Carolina
+S739870,723,Tennessee
+S739927,689,Tennessee
+S740140,765,Tennessee
+S740611,677,Tennessee
+S740708,693,Tennessee
+S740760,722,North Carolina
+S740967,757,Tennessee
+S742048,866,Iowa
+S742431,708,Tennessee
+S743130,699,Tennessee
+S743213,727,Tennessee
+S743475,774,North Carolina
+S743504,795,North Carolina
+S743919,849,Iowa
+S744430,737,North Carolina
+S744454,804,North Carolina
+S744588,768,Tennessee
+S746728,674,Tennessee
+S746737,857,Iowa
+S746877,780,Tennessee
+S747135,864,Iowa
+S747224,828,Iowa
+S747311,861,Iowa
+S748059,852,Iowa
+S748428,716,North Carolina
+S748447,767,North Carolina
+S748619,793,North Carolina
+S748707,729,Tennessee
+S748746,816,Iowa
+S748766,823,Iowa
+S748972,761,Tennessee
+S749250,778,North Carolina
+S749303,805,North Carolina
+S749386,697,Tennessee
+S749715,843,Iowa
+S749724,847,Iowa
+S749732,851,Iowa
+S750044,855,Iowa
+S750090,836,Iowa
+S750292,829,Iowa
+S750448,789,North Carolina
+S750791,860,Iowa
+S750874,779,Tennessee
+S751097,744,Tennessee
+S751111,745,North Carolina
+S751155,759,North Carolina
+S751231,694,Tennessee
+S751338,712,Tennessee
+S752672,865,Iowa
+S752906,787,North Carolina
+S753251,827,Iowa
+S753362,726,North Carolina
+S753487,683,North Carolina
+S753533,730,North Carolina
+S753568,755,North Carolina
+S753605,819,Iowa
+S753645,803,North Carolina
+S753663,809,North Carolina
+S753745,773,North Carolina
+S753808,728,North Carolina
+S753981,754,Tennessee
+S754084,740,Tennessee
+S754123,685,Tennessee
+S754301,764,Tennessee
+S754426,736,North Carolina
+S754452,824,Iowa
+S754681,749,North Carolina
+S754723,721,Tennessee
+S754915,781,North Carolina
+S755028,753,North Carolina
+S755299,707,North Carolina
+S755306,775,North Carolina
+S755587,783,North Carolina
+S755616,718,North Carolina
+S755964,859,Iowa
+S756000,853,Iowa
+S756112,1085,North Carolina
+S756494,802,North Carolina
+S756528,692,Tennessee
+S756873,698,Tennessee
+S756899,725,North Carolina
+S756906,733,Tennessee
+S757071,830,Iowa
+S757127,681,North Carolina
+S757321,839,Iowa
+S757342,842,Iowa
+S757375,817,Iowa
+S757388,818,Iowa
+S757563,715,North Carolina
+S757610,815,Iowa
+S757633,711,North Carolina
+S757649,686,Tennessee
+S757738,820,Iowa
+S757761,762,North Carolina
+S757778,760,North Carolina
+S757806,841,Iowa
+S757836,862,Iowa
+S758229,741,Tennessee
+S758251,867,Iowa
+S758408,837,Iowa
+S758525,1094,North Carolina
+S758587,791,North Carolina
+S758694,822,Iowa
+S758747,821,Iowa
+S758848,785,North Carolina
+S758899,1142,North Carolina
+S758947,1218,Iowa
+S759211,756,Tennessee
+S759316,801,North Carolina
+S759406,790,North Carolina
+S759422,796,North Carolina
+S759434,688,North Carolina
+S759661,746,North Carolina
+S759674,845,Iowa
+S760043,786,North Carolina
+S760065,682,North Carolina
+S760291,680,North Carolina
+S760385,844,Iowa
+S760389,834,Iowa
+S760511,676,North Carolina
+S760529,732,North Carolina
+S760534,772,North Carolina
+S760707,840,Iowa
+S760916,684,North Carolina
+S760961,811,North Carolina
+S760982,806,North Carolina
+S760989,850,Iowa
+S761037,705,Tennessee
+S761134,1092,North Carolina
+S761332,808,North Carolina
+S761369,771,Tennessee
+S761732,800,North Carolina
+S761780,812,Iowa
+S762096,1115,North Carolina
+S762188,813,Iowa
+S762491,1230,Iowa
+S762510,1252,Iowa
+S762596,1264,Iowa
+S762816,792,North Carolina
+S763118,794,North Carolina
+S763164,706,North Carolina
+S763177,731,North Carolina
+S763595,846,Iowa
+S763669,825,Iowa
+S763702,1104,Tennessee
+S763725,739,Tennessee
+S763749,704,Tennessee
+S763835,777,North Carolina
+S763905,1088,North Carolina
+S763943,1082,North Carolina
+S764054,858,Iowa
+S764096,1108,North Carolina
+S764250,1159,North Carolina
+S764359,743,North Carolina
+S764428,1138,Tennessee
+S764481,833,Iowa
+S764506,814,Iowa
+S764552,1214,Iowa
+S764593,735,North Carolina
+S764649,863,Iowa
+S764780,719,Tennessee
+S764784,702,Tennessee
+S764931,668,Tennessee
+S764933,848,Iowa
+S764938,750,Tennessee
+S765339,838,Iowa
+S765367,748,Tennessee
+S766080,763,North Carolina
+S766182,669,North Carolina
+S766450,1110,North Carolina
+S766598,776,Tennessee
+S767019,1143,North Carolina
+S767026,1136,North Carolina
+S767057,835,Iowa
+S767060,1129,North Carolina
+S767072,1161,North Carolina
+S767082,856,Iowa
+S767445,1175,North Carolina
+S767497,1173,North Carolina
+S767563,691,Tennessee
+S767827,1147,North Carolina
+S767888,1149,North Carolina
+S767994,690,North Carolina
+S768041,675,Tennessee
+S768057,695,Tennessee
+S768306,724,Tennessee
+S768317,752,North Carolina
+S768321,696,Tennessee
+S768343,687,Tennessee
+S768355,747,Tennessee
+S768395,734,North Carolina
+S768497,1106,North Carolina
+S768594,1102,North Carolina
+S768758,788,North Carolina
+S768815,797,North Carolina
+S768971,703,Tennessee
+S768999,713,Tennessee
+S769004,678,North Carolina
+S769324,738,North Carolina
+S769398,798,North Carolina
+S769414,709,North Carolina
+S769422,671,Tennessee
+S769497,1151,North Carolina
+S769506,670,Tennessee
+S769535,1187,North Carolina
+S769567,784,North Carolina
+S769613,854,Iowa
+S769858,717,North Carolina
+S770037,1205,Iowa
+S770137,826,Iowa
+S770287,810,North Carolina
+S770438,770,North Carolina
+S770467,700,North Carolina
+S770938,1095,Tennessee
+S771110,1107,Tennessee
+S771220,1122,North Carolina
+S771395,1119,North Carolina
+S771447,1096,North Carolina
+S771610,831,Iowa
+S771924,832,Iowa
+S772400,1213,Iowa
+S772435,1260,Iowa
+S772561,1204,Iowa
+S772596,1253,Iowa
+S773028,1227,Iowa
+S773052,1109,Tennessee
+S773082,1209,Iowa
+S773138,1207,Iowa
+S773151,1254,Iowa
+S773261,1125,Tennessee
+S773296,1224,Iowa
+S773300,1208,Iowa
+S773374,1210,Iowa
+S773390,1241,Iowa
+S773397,1089,Tennessee
+S773436,1215,Iowa
+S773558,1257,Iowa
+S773659,1153,Tennessee
+S773913,1239,Iowa
+S773991,1238,Iowa
+S774309,1237,Iowa
+S774494,1196,North Carolina
+S774596,1137,North Carolina
+S774706,1200,North Carolina
+S774731,1249,Iowa
+S774789,1201,North Carolina
+S774794,1248,Iowa
+S774986,1225,Iowa
+S775029,1176,North Carolina
+S775535,1150,North Carolina
+S775595,1177,North Carolina
+S775664,1087,Tennessee
+S775665,1105,Tennessee
+S775686,1113,Tennessee
+S776032,1179,North Carolina
+S776166,1188,North Carolina
+S776189,1195,North Carolina
+S776431,1101,North Carolina
+S776826,1158,North Carolina
+S776861,1090,North Carolina
+S776863,1189,North Carolina
+S776908,1191,North Carolina
+S776909,1174,North Carolina
+S776922,1152,North Carolina
+S776924,1181,North Carolina
+S777270,1160,North Carolina
+S777421,1226,Iowa
+S777436,1220,Iowa
+S777438,1259,Iowa
+S777446,1222,Iowa
+S777654,1219,Iowa
+S777662,1246,Iowa
+S777815,1091,North Carolina
+S777824,1139,North Carolina
+S777891,1183,North Carolina
+S777899,1124,North Carolina
+S777931,1081,North Carolina
+S777954,1164,North Carolina
+S777965,1126,North Carolina
+S778114,1131,Tennessee
+S778203,1163,Tennessee
+S778207,1156,Tennessee
+S778397,1258,Iowa
+S779041,1242,Iowa
+S779071,1265,Iowa
+S779430,1212,Iowa
+S779848,1157,North Carolina
+S779949,1123,Tennessee
+S780031,1133,North Carolina
+S780076,1099,North Carolina
+S780084,1178,North Carolina
+S780101,1116,North Carolina
+S780148,1097,North Carolina
+S780149,1118,North Carolina
+S780286,1217,Iowa
+S780379,1084,North Carolina
+S780567,1228,Iowa
+S780574,1202,Iowa
+S780590,1229,Iowa
+S780705,1182,North Carolina
+S780880,1130,Tennessee
+S780883,1244,Iowa
+S780930,1216,Iowa
+S780955,1231,Iowa
+S781047,1262,Iowa
+S781110,1180,North Carolina
+S781170,1086,North Carolina
+S781198,1240,Iowa
+S781438,1256,Iowa
+S781525,1266,Iowa
+S781535,1232,Iowa
+S781767,1127,North Carolina
+S782000,1193,North Carolina
+S782089,1251,Iowa
+S782100,1114,North Carolina
+S782114,1117,North Carolina
+S782131,1169,North Carolina
+S782134,1155,North Carolina
+S782378,1255,Iowa
+S782450,1192,North Carolina
+S782460,1211,Iowa
+S782580,1083,North Carolina
+S782741,1221,Iowa
+S782841,1128,North Carolina
+S782853,1111,North Carolina
+S782969,1263,Iowa
+S783744,1146,Tennessee
+S783860,1170,North Carolina
+S783926,1233,Iowa
+S783949,1145,Tennessee
+S784015,1144,Tennessee
+S784389,1235,Iowa
+S784555,1098,Tennessee
+S784749,1223,Iowa
+S784827,1250,Iowa
+S784856,1194,North Carolina
+S784860,1135,North Carolina
+S784978,1185,North Carolina
+S784980,1198,North Carolina
+S784984,1186,North Carolina
+S785028,1245,Iowa
+S785115,1154,Tennessee
+S785229,1103,North Carolina
+S785385,1120,North Carolina
+S785816,1162,North Carolina
+S785959,1121,North Carolina
+S786182,1172,North Carolina
+S786755,1148,North Carolina
+S786907,1197,North Carolina
+S787044,1261,Iowa
+S787165,1080,North Carolina
+S787257,1100,North Carolina
+S787572,1206,Iowa
+S788211,1243,Iowa
+S788437,1203,Iowa
+S788666,1132,North Carolina
+S789387,1168,North Carolina
+S789990,1247,Iowa
+S790337,1112,North Carolina
+S790338,1134,North Carolina
+S790513,1167,North Carolina
+S790667,1236,Iowa
+S792106,769,Tennessee
+S793011,1544,North Carolina
+S793682,1171,North Carolina
+S794783,1166,North Carolina
+S794819,1184,North Carolina
+S795066,1234,Iowa
+S795231,1093,Tennessee
+S795691,1190,North Carolina
+S796560,1140,North Carolina
+S796695,1141,Tennessee
+S797121,1561,North Carolina
+S797468,1527,Tennessee
+S797841,1598,North Carolina
+S798653,1165,North Carolina
+S798671,1199,North Carolina
+S799373,1574,Tennessee
+S799730,1524,Tennessee
+S800227,1543,North Carolina
+S800348,1581,Tennessee
+S801576,1565,North Carolina
+S802989,1516,Tennessee
+S803568,1622,North Carolina
+S803664,1620,North Carolina
+S805291,1586,Tennessee
+S805917,1545,Tennessee
+S805925,1519,Tennessee
+S806179,1595,North Carolina
+S806181,1607,North Carolina
+S807925,1688,Iowa
+S809593,1517,Tennessee
+S809768,1558,Tennessee
+S809884,1582,North Carolina
+S810119,1636,North Carolina
+S810149,1553,North Carolina
+S810279,1596,North Carolina
+S810960,1594,North Carolina
+S811102,1585,Tennessee
+S811290,1605,North Carolina
+S811389,1578,North Carolina
+S812027,1629,North Carolina
+S812115,1536,Tennessee
+S812378,1531,Tennessee
+S812577,1526,North Carolina
+S813123,1556,Tennessee
+S813266,1572,North Carolina
+S813299,1592,North Carolina
+S813462,1573,North Carolina
+S813465,1522,North Carolina
+S813542,1579,North Carolina
+S814320,1559,North Carolina
+S814726,1603,Tennessee
+S814732,1554,Tennessee
+S814835,1597,North Carolina
+S814850,1604,Tennessee
+S815061,1616,North Carolina
+S815085,1639,North Carolina
+S815425,1576,Tennessee
+S815466,1513,Tennessee
+S815893,1652,Iowa
+S816260,1518,Tennessee
+S816338,1528,Tennessee
+S816922,1625,North Carolina
+S816963,1640,North Carolina
+S817543,1580,Tennessee
+S817783,1515,North Carolina
+S817952,1609,North Carolina
+S818096,1588,North Carolina
+S818371,1514,North Carolina
+S818385,1577,North Carolina
+S818563,1552,North Carolina
+S819009,1635,North Carolina
+S819127,1679,Iowa
+S819164,1546,North Carolina
+S819187,1590,North Carolina
+S819337,1591,North Carolina
+S819364,1681,Iowa
+S819465,1664,Iowa
+S819507,1672,Iowa
+S819657,1644,Iowa
+S819694,1655,Iowa
+S819843,1641,North Carolina
+S820034,1627,North Carolina
+S820227,1571,North Carolina
+S820293,1564,North Carolina
+S820316,1601,North Carolina
+S820456,1614,North Carolina
+S820780,1569,North Carolina
+S820958,1680,Iowa
+S821032,1653,Iowa
+S821901,1642,North Carolina
+S822267,1662,Iowa
+S822352,1534,Tennessee
+S822411,1563,Tennessee
+S822786,1674,Iowa
+S822848,1602,North Carolina
+S822895,1541,North Carolina
+S822900,1562,North Carolina
+S822925,1532,North Carolina
+S823027,1548,Tennessee
+S823059,1637,North Carolina
+S823852,1615,North Carolina
+S823876,1557,North Carolina
+S823959,1654,Iowa
+S824090,1824,North Carolina
+S824223,1540,North Carolina
+S824316,1587,North Carolina
+S824376,1659,Iowa
+S824425,1589,Tennessee
+S824470,1658,Iowa
+S825064,1611,Tennessee
+S825329,1683,Iowa
+S825590,1678,Iowa
+S825659,1673,Iowa
+S825807,1668,Iowa
+S826087,1827,North Carolina
+S826092,1938,Iowa
+S826503,1628,North Carolina
+S826657,1566,Tennessee
+S826860,1551,Tennessee
+S826945,1921,Iowa
+S827251,1682,Iowa
+S827266,1677,Iowa
+S827433,1666,Iowa
+S827624,1632,North Carolina
+S827958,1631,North Carolina
+S828291,1549,North Carolina
+S828325,1630,North Carolina
+S828985,1533,Tennessee
+S829112,1600,Tennessee
+S829196,1670,Iowa
+S829392,1665,Iowa
+S829732,1649,Iowa
+S829761,1599,North Carolina
+S830590,1613,North Carolina
+S830614,1520,North Carolina
+S831256,1842,North Carolina
+S831439,1650,Iowa
+S831443,1663,Iowa
+S831586,1618,North Carolina
+S832112,1638,North Carolina
+S832711,1835,Tennessee
+S832876,1685,Iowa
+S833769,1656,Iowa
+S833802,1913,Iowa
+S833991,1667,Iowa
+S834169,1651,Iowa
+S834193,1675,Iowa
+S834294,1646,Iowa
+S834459,1633,North Carolina
+S834546,1648,Iowa
+S834575,1684,Iowa
+S834824,1584,North Carolina
+S834829,1535,North Carolina
+S834834,1593,North Carolina
+S834840,1530,Tennessee
+S834984,1606,North Carolina
+S835132,1538,Tennessee
+S835225,1901,Iowa
+S835368,1669,Iowa
+S835495,1908,Iowa
+S835737,1608,Tennessee
+S835773,1853,North Carolina
+S835806,1686,Iowa
+S836143,1671,Iowa
+S836260,1542,North Carolina
+S836519,1623,North Carolina
+S836643,1539,North Carolina
+S836644,1568,North Carolina
+S836910,1661,Iowa
+S837030,1634,North Carolina
+S837416,1840,North Carolina
+S837453,1676,Iowa
+S837523,1647,Iowa
+S837670,1643,Iowa
+S837764,1583,North Carolina
+S838043,1547,North Carolina
+S838329,1567,Tennessee
+S838836,1869,North Carolina
+S838848,1894,Iowa
+S839138,1929,Iowa
+S839447,1856,North Carolina
+S839458,1537,North Carolina
+S839573,1575,North Carolina
+S839592,1617,North Carolina
+S839667,1619,North Carolina
+S839685,1837,Tennessee
+S839737,1624,North Carolina
+S839779,1550,North Carolina
+S839900,1626,North Carolina
+S840243,1831,North Carolina
+S840737,1570,Tennessee
+S841009,1826,Tennessee
+S841184,1899,Iowa
+S841270,1560,North Carolina
+S841369,1525,North Carolina
+S841419,1529,Tennessee
+S841443,1920,Iowa
+S841676,1521,Tennessee
+S841959,1555,North Carolina
+S841994,1621,North Carolina
+S842121,1612,North Carolina
+S842162,1523,North Carolina
+S842277,1687,Iowa
+S842355,1657,Iowa
+S842399,1645,Iowa
+S842779,1900,Iowa
+S842784,1923,Iowa
+S842831,1660,Iowa
+S843230,1933,Iowa
+S843350,1919,Iowa
+S843724,1844,Tennessee
+S843743,1852,North Carolina
+S843752,1860,North Carolina
+S844393,1836,North Carolina
+S844617,1879,North Carolina
+S844636,1872,North Carolina
+S844663,1875,North Carolina
+S845380,1890,North Carolina
+S845394,1846,North Carolina
+S845395,1838,North Carolina
+S845840,1880,North Carolina
+S845947,1828,North Carolina
+S845960,1870,North Carolina
+S845995,1830,Tennessee
+S846065,1935,Iowa
+S846501,1905,Iowa
+S846568,1877,North Carolina
+S846876,1893,Iowa
+S847186,1823,North Carolina
+S847272,1934,Iowa
+S847622,1857,North Carolina
+S847667,1886,North Carolina
+S847688,1833,Tennessee
+S847775,1904,Iowa
+S847970,1841,North Carolina
+S848043,1930,Iowa
+S848127,1896,Iowa
+S848233,1895,Iowa
+S848269,1829,North Carolina
+S848532,1922,Iowa
+S848615,1881,North Carolina
+S848711,1822,North Carolina
+S848827,1865,Tennessee
+S848917,1903,Iowa
+S848919,1906,Iowa
+S849045,1898,Iowa
+S849404,1914,Iowa
+S849415,1931,Iowa
+S849501,1885,North Carolina
+S849688,1862,North Carolina
+S849704,1861,North Carolina
+S849844,1834,North Carolina
+S849856,1892,North Carolina
+S849871,1871,North Carolina
+S849876,1848,North Carolina
+S850151,1847,Tennessee
+S850820,1924,Iowa
+S850854,1915,Iowa
+S850948,1936,Iowa
+S851469,1610,Tennessee
+S851474,1850,Tennessee
+S851491,1843,Tennessee
+S851584,1873,North Carolina
+S851684,1912,Iowa
+S851705,1876,North Carolina
+S851740,1888,North Carolina
+S851835,1940,Iowa
+S851858,1910,Iowa
+S851901,1874,North Carolina
+S851952,1878,North Carolina
+S852132,1889,North Carolina
+S852507,1854,North Carolina
+S852981,1845,North Carolina
+S853177,1863,North Carolina
+S853187,1939,Iowa
+S853415,1859,North Carolina
+S853709,1932,Iowa
+S853941,1866,North Carolina
+S854006,1855,North Carolina
+S854221,1926,Iowa
+S854234,1825,Tennessee
+S854432,1858,North Carolina
+S854875,1832,Tennessee
+S855359,1897,Iowa
+S855374,1911,Iowa
+S855399,1937,Iowa
+S855443,1839,Tennessee
+S855677,1902,Iowa
+S855756,1917,Iowa
+S855796,1907,Iowa
+S855995,1916,Iowa
+S856108,1941,Iowa
+S856174,1851,North Carolina
+S856580,1891,North Carolina
+S856586,1883,North Carolina
+S856834,1864,North Carolina
+S856840,1868,North Carolina
+S856911,1884,North Carolina
+S857079,1928,Iowa
+S857096,1927,Iowa
+S857168,1849,North Carolina
+S857225,1925,Iowa
+S857334,1867,North Carolina
+S857372,1882,North Carolina
+S857832,1918,Iowa
+S857929,1887,North Carolina
+S858186,1909,Iowa

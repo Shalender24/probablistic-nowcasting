@@ -1,0 +1,43 @@
+# Dataset and Preprocessing Configuration
+
+data:
+  # Path to current subset HDF5 or future full dataset
+  h5_path: "data/processed/vil_fast_256.h5"
+  candidates_csv: "data/raw/region_event_candidates.csv"
+  
+  # Temporal window configuration (5-minute frame spacing)
+  input_frames: 12       # 60 minutes historical input
+  forecast_frames: 12    # 60 minutes future target
+  total_frames: 24       # 12 + 12
+  
+  # Spatial configuration (Decision 1: default 256x256, easily configurable)
+  img_size: [256, 256]
+  native_size: [256, 256]
+  
+  # Missing data & encoding
+  missing_sentinel: 255
+  normalize_scale: 254.0 # VIL values 0..254 scaled to 0.0..1.0
+  
+  # Pattern thresholding (Decision 3)
+  pattern_threshold: 74  # ~35 dBZ (convective storm core boundary)
+  eval_thresholds: [16, 74, 133, 160] # Light rain, moderate, heavy, severe
+  
+  # Window sliding strides
+  train_stride: 6        # Stride between extracted sequences in training (5 windows/event)
+  eval_stride: 12        # Non-overlapping stride for clean evaluation
+  
+  # Geographic split partitions (3 Diverse Source / 3 Unseen Target)
+  source_regions:
+    - "Kansas"
+    - "Florida"
+    - "Colorado"
+  target_regions:
+    - "Tennessee"
+    - "North Carolina"
+    - "Iowa"
+  # Training events subset (750 events: ~250 per region) and validation events (150 events: ~50 per region)
+  train_events: 750
+  val_events: 150
+  
+  # Split manifest save location
+  split_manifest_dir: "manifests"

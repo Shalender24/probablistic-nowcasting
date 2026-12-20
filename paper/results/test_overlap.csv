@@ -1,0 +1,879 @@
+event_id,region,day,event_type,ov_train,ov_val,ov_space,ov_frac,cover
+S693411,Iowa,2017-06-14,Thunderstorm Wind,False,False,True,0.0,0.9384765625
+S693426,North Carolina,2017-06-14,Thunderstorm Wind,False,False,False,0.0,0.0
+S693691,Tennessee,2017-06-15,Thunderstorm Wind,False,False,True,0.0,0.3935546875
+S694335,Tennessee,2017-06-18,Thunderstorm Wind,False,False,False,0.0,0.0
+S694445,Iowa,2017-06-15,Thunderstorm Wind,False,False,True,0.0,0.765625
+S694450,Iowa,2017-06-16,Thunderstorm Wind,True,True,True,0.3227810329861097,0.62890625
+S694467,Iowa,2017-06-14,Thunderstorm Wind,False,False,True,0.0,0.150390625
+S694474,Iowa,2017-06-14,Thunderstorm Wind,False,False,True,0.0,0.3828125
+S695363,Tennessee,2017-06-23,Thunderstorm Wind,False,False,True,0.0,0.3994140625
+S697577,North Carolina,2017-06-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S697738,North Carolina,2017-07-03,Flash Flood,False,False,False,0.0,0.0
+S698027,Iowa,2017-07-05,Hail,False,False,True,0.0,0.1181640625
+S698126,North Carolina,2017-06-15,Thunderstorm Wind,False,False,True,0.0,0.5595703125
+S698178,North Carolina,2017-07-02,Thunderstorm Wind,False,False,True,0.0,0.60546875
+S699043,North Carolina,2017-07-06,Thunderstorm Wind,False,False,False,0.0,0.0
+S699561,North Carolina,2017-07-06,Thunderstorm Wind,False,False,True,0.0,0.5576171875
+S700279,Iowa,2017-06-18,Thunderstorm Wind,True,False,True,0.3038194444444467,0.365234375
+S700326,Iowa,2017-07-04,Hail,False,False,True,0.0,0.30859375
+S700342,Tennessee,2017-06-16,Thunderstorm Wind,True,False,True,0.37684461805555797,0.7646484375
+S700472,Tennessee,2017-06-18,Thunderstorm Wind,False,False,True,0.0,0.26953125
+S700591,North Carolina,2017-07-07,Thunderstorm Wind,False,False,False,0.0,0.0
+S700638,Iowa,2017-06-14,Hail,False,False,True,0.0,0.5087890625
+S701261,North Carolina,2017-07-18,Thunderstorm Wind,False,False,False,0.0,0.0
+S702356,North Carolina,2017-07-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S702573,North Carolina,2017-07-01,Thunderstorm Wind,False,False,True,0.0,0.134765625
+S702605,Tennessee,2017-07-03,Thunderstorm Wind,False,False,True,0.0,0.220703125
+S702610,North Carolina,2017-07-02,Flash Flood,False,False,False,0.0,0.0
+S703235,Iowa,2017-06-16,Thunderstorm Wind,False,False,True,0.0,0.2763671875
+S703417,North Carolina,2017-06-14,Thunderstorm Wind,False,False,False,0.0,0.0
+S703457,Iowa,2017-06-28,Thunderstorm Wind,True,False,True,0.2506510416666711,0.5166015625
+S704340,Iowa,2017-06-29,Tornado,False,False,True,0.0,0.224609375
+S704753,North Carolina,2017-06-15,Thunderstorm Wind,False,False,True,0.0,0.591796875
+S704755,North Carolina,2017-06-22,Thunderstorm Wind,False,False,True,0.0,0.7958984375
+S704783,North Carolina,2017-06-23,Thunderstorm Wind,False,False,True,0.0,0.5107421875
+S705069,North Carolina,2017-06-15,Thunderstorm Wind,False,False,False,0.0,0.0
+S705399,Iowa,2017-06-15,Hail,True,True,True,0.4929470486111092,0.78125
+S705462,Iowa,2017-07-11,Hail,False,False,True,0.0,0.9775390625
+S705932,Iowa,2017-06-14,Thunderstorm Wind,False,False,True,0.0,0.041015625
+S705998,North Carolina,2017-08-06,Thunderstorm Wind,False,False,False,0.0,0.0
+S706130,Iowa,2017-06-16,Hail,False,False,True,0.0,0.0078125
+S706232,Iowa,2017-07-07,Hail,False,False,True,0.0,0.177734375
+S706342,Iowa,2017-06-23,Hail,False,False,True,0.0,0.6875
+S706519,North Carolina,2017-06-15,Thunderstorm Wind,False,False,True,0.0,0.720703125
+S706556,Iowa,2017-06-29,Funnel Cloud,False,False,True,0.0,0.744140625
+S706671,North Carolina,2017-06-30,Thunderstorm Wind,False,False,False,0.0,0.0
+S707158,North Carolina,2017-06-15,Thunderstorm Wind,False,False,True,0.0,0.62109375
+S707246,North Carolina,2017-08-15,Flash Flood,False,False,False,0.0,0.0
+S707677,Tennessee,2017-06-23,Thunderstorm Wind,True,False,True,0.4759114583333344,0.970703125
+S707910,Tennessee,2017-07-03,Tornado,False,False,True,0.0,0.6484375
+S708419,Iowa,2017-07-11,Thunderstorm Wind,False,False,True,0.0,0.283203125
+S708533,Iowa,2017-08-10,Hail,False,False,True,0.0,0.068359375
+S708557,Iowa,2017-07-01,Hail,False,False,True,0.0,0.14453125
+S708564,Iowa,2017-07-02,Hail,False,False,True,0.0,0.259765625
+S708597,Iowa,2017-07-18,Thunderstorm Wind,False,False,True,0.0,0.2548828125
+S708647,North Carolina,2017-07-04,Thunderstorm Wind,False,False,True,0.0,0.673828125
+S708687,North Carolina,2017-07-07,Thunderstorm Wind,False,False,True,0.0,0.7109375
+S708708,North Carolina,2017-07-11,Thunderstorm Wind,True,False,True,0.030815972222221186,0.755859375
+S708903,Iowa,2017-07-07,Thunderstorm Wind,False,False,True,0.0,0.119140625
+S708948,North Carolina,2017-06-13,Thunderstorm Wind,False,False,False,0.0,0.0
+S709326,Tennessee,2017-07-23,Hail,False,False,True,0.0,0.466796875
+S709330,Tennessee,2017-07-25,Flash Flood,False,False,True,0.0,0.6484375
+S709968,Iowa,2017-07-19,Thunderstorm Wind,False,False,True,0.0,0.470703125
+S710062,Iowa,2017-06-13,Thunderstorm Wind,False,False,True,0.0,0.1044921875
+S710140,North Carolina,2017-06-16,Thunderstorm Wind,False,False,False,0.0,0.0
+S710154,North Carolina,2017-06-20,Flash Flood,False,False,False,0.0,0.0
+S710328,North Carolina,2017-06-24,Thunderstorm Wind,False,False,True,0.0,0.1669921875
+S710355,Iowa,2017-07-20,Thunderstorm Wind,False,False,True,0.0,0.2353515625
+S710514,Iowa,2017-06-29,Hail,False,True,True,0.0,0.7265625
+S711491,North Carolina,2017-09-01,Flash Flood,False,False,False,0.0,0.0
+S711519,Iowa,2017-07-19,Thunderstorm Wind,False,False,True,0.0,0.494140625
+S711980,North Carolina,2017-07-02,Thunderstorm Wind,False,False,True,0.0,0.5126953125
+S711984,North Carolina,2017-07-04,Thunderstorm Wind,False,False,True,0.0,0.2744140625
+S712004,Tennessee,2017-08-19,Hail,False,False,True,0.0,0.078125
+S712119,Tennessee,2017-07-04,Thunderstorm Wind,False,False,True,0.0,0.9560546875
+S712121,Tennessee,2017-07-08,Hail,False,False,True,0.0,0.8349609375
+S712142,Tennessee,2017-08-11,Thunderstorm Wind,False,False,True,0.0,0.55078125
+S712144,Tennessee,2017-08-23,Lightning,False,False,True,0.0,0.6162109375
+S712152,Tennessee,2017-08-28,Flash Flood,False,False,True,0.0,0.296875
+S712391,Iowa,2017-06-13,Hail,True,False,True,0.2973090277777757,0.642578125
+S712445,Iowa,2017-06-14,Thunderstorm Wind,True,False,True,0.4218750000000011,0.625
+S712492,Iowa,2017-06-22,Hail,False,False,True,0.0,0.5439453125
+S712497,Iowa,2017-06-22,Thunderstorm Wind,False,False,True,0.0,0.2392578125
+S712512,Iowa,2017-06-28,Hail,False,False,True,0.0,0.5556640625
+S712641,Iowa,2017-07-16,Thunderstorm Wind,False,False,True,0.0,0.087890625
+S713303,Tennessee,2017-08-14,Flash Flood,False,False,True,0.0,0.755859375
+S713338,Tennessee,2017-07-28,Flash Flood,False,False,True,0.0,0.158203125
+S713497,Iowa,2017-08-16,Tornado,False,False,True,0.0,0.1875
+S713505,North Carolina,2017-07-05,Thunderstorm Wind,False,False,True,0.0,0.1484375
+S713556,North Carolina,2017-07-08,Thunderstorm Wind,False,False,True,0.0,0.205078125
+S713618,North Carolina,2017-07-08,Thunderstorm Wind,False,False,True,0.0,0.2626953125
+S713927,North Carolina,2017-07-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S713937,Iowa,2017-07-21,Thunderstorm Wind,False,False,True,0.0,0.96875
+S714040,Iowa,2017-07-19,Thunderstorm Wind,False,False,True,0.0,0.251953125
+S714069,Iowa,2017-07-21,Hail,False,False,True,0.0,0.4296875
+S714079,Iowa,2017-07-22,Thunderstorm Wind,False,False,True,0.0,0.3056640625
+S714147,Iowa,2017-07-07,Hail,False,False,True,0.0,0.0283203125
+S714156,Iowa,2017-07-25,Hail,False,False,True,0.0,0.3525390625
+S714243,North Carolina,2017-07-08,Thunderstorm Wind,False,False,False,0.0,0.0
+S714311,North Carolina,2017-07-05,Thunderstorm Wind,False,False,True,0.0,0.1923828125
+S714619,North Carolina,2017-07-19,Thunderstorm Wind,False,False,True,0.0,0.552734375
+S714657,North Carolina,2017-07-23,Thunderstorm Wind,False,False,True,0.0,0.640625
+S714671,Iowa,2017-08-26,Hail,False,False,True,0.0,0.7119140625
+S714684,Iowa,2017-08-10,Hail,False,False,True,0.0,0.6171875
+S714698,North Carolina,2017-07-24,Thunderstorm Wind,False,False,True,0.0,0.55859375
+S714757,North Carolina,2017-07-26,Thunderstorm Wind,False,False,True,0.0,0.73046875
+S714807,North Carolina,2017-07-09,Thunderstorm Wind,True,False,True,0.06079101562500011,0.841796875
+S715150,North Carolina,2017-07-19,Thunderstorm Wind,False,False,True,0.0,0.1513671875
+S715211,North Carolina,2017-07-20,Lightning,True,False,True,0.02536349826389127,0.994140625
+S715243,Iowa,2017-07-06,Thunderstorm Wind,False,False,True,0.0,0.5869140625
+S715350,Iowa,2017-07-21,Hail,False,False,True,0.0,0.6943359375
+S715361,Iowa,2017-07-21,Thunderstorm Wind,False,False,True,0.0,0.822265625
+S715445,North Carolina,2017-07-23,Thunderstorm Wind,False,False,True,0.0,0.18359375
+S715503,North Carolina,2017-07-28,Thunderstorm Wind,False,False,True,0.0,0.240234375
+S715539,Iowa,2017-07-22,Thunderstorm Wind,False,False,True,0.0,0.5107421875
+S715549,North Carolina,2017-09-19,Thunderstorm Wind,False,False,True,0.0,0.4697265625
+S715594,Iowa,2017-07-22,Thunderstorm Wind,True,False,True,0.07885742187500239,0.20703125
+S716031,Iowa,2017-07-26,Tornado,False,False,True,0.0,0.6171875
+S716062,North Carolina,2017-09-06,Thunderstorm Wind,False,False,True,0.0,0.62109375
+S716429,North Carolina,2017-07-18,Flood,False,False,True,0.0,0.37890625
+S716634,North Carolina,2017-07-27,Flash Flood,False,False,True,0.0,0.0224609375
+S716754,North Carolina,2017-07-24,Flash Flood,False,False,True,0.0,0.59375
+S716897,North Carolina,2017-07-29,Heavy Rain,False,False,False,0.0,0.0
+S716932,Iowa,2017-06-14,Thunderstorm Wind,False,False,True,0.0,0.2626953125
+S717083,Iowa,2017-06-20,Thunderstorm Wind,False,False,True,0.0,0.01953125
+S717198,North Carolina,2017-07-16,Thunderstorm Wind,False,False,True,0.0,0.970703125
+S717216,North Carolina,2017-07-25,Thunderstorm Wind,False,False,True,0.0,0.60546875
+S717284,North Carolina,2017-08-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S717337,Iowa,2017-08-21,Hail,False,False,True,0.0,0.59375
+S717437,Iowa,2017-08-14,Funnel Cloud,False,False,True,0.0,0.3466796875
+S717508,Iowa,2017-08-06,Funnel Cloud,False,False,True,0.0,0.1455078125
+S717523,Iowa,2017-08-27,Hail,False,False,True,0.0,0.4052734375
+S717544,Iowa,2017-07-20,Thunderstorm Wind,False,False,True,0.0,0.271484375
+S717564,North Carolina,2017-08-13,Thunderstorm Wind,False,False,True,0.0,0.998046875
+S717593,Tennessee,2017-09-05,Hail,False,False,True,0.0,0.2294921875
+S717663,Tennessee,2017-09-19,Hail,False,False,True,0.0,0.3212890625
+S717685,Iowa,2017-06-14,Thunderstorm Wind,False,False,True,0.0,0.72265625
+S717797,Tennessee,2017-08-31,Flash Flood,False,False,True,0.0,0.8203125
+S717987,North Carolina,2017-10-08,Thunderstorm Wind,False,False,False,0.0,0.0
+S718257,Iowa,2017-09-20,Hail,False,False,True,0.0,0.15234375
+S718281,Iowa,2017-08-24,Hail,False,False,True,0.0,0.7880859375
+S718377,North Carolina,2017-09-02,Thunderstorm Wind,False,False,True,0.0,0.6826171875
+S718422,Iowa,2017-08-30,Hail,False,False,True,0.0,0.041015625
+S718633,Tennessee,2017-08-31,Tornado,False,False,True,0.0,0.5087890625
+S718866,North Carolina,2017-08-08,Heavy Rain,False,False,False,0.0,0.0
+S718945,Iowa,2017-08-17,Tornado,False,False,True,0.0,0.3671875
+S719332,North Carolina,2017-08-07,Thunderstorm Wind,False,False,True,0.0,0.2861328125
+S719397,Iowa,2017-08-01,Hail,False,False,True,0.0,0.5244140625
+S719409,Iowa,2017-08-13,Hail,True,False,True,0.09168836805555815,0.376953125
+S719422,Iowa,2017-08-19,Hail,False,False,True,0.0,0.4931640625
+S719568,North Carolina,2017-08-08,Flood,False,False,True,0.0,0.146484375
+S719679,Tennessee,2017-10-23,Tornado,False,False,True,0.0,0.4140625
+S719854,Tennessee,2017-09-01,Tornado,False,False,False,0.0,0.0
+S719872,Iowa,2017-08-21,Hail,False,False,True,0.0,0.5380859375
+S719890,Iowa,2017-08-26,Thunderstorm Wind,False,False,True,0.0,0.3515625
+S719976,North Carolina,2017-08-13,Heavy Rain,False,False,False,0.0,0.0
+S720162,Iowa,2017-08-18,Hail,False,False,True,0.0,0.0244140625
+S720194,North Carolina,2017-08-17,Thunderstorm Wind,False,False,False,0.0,0.0
+S720484,North Carolina,2017-08-07,Thunderstorm Wind,False,False,True,0.0,0.3779296875
+S720524,North Carolina,2017-08-31,Thunderstorm Wind,False,False,True,0.0,0.376953125
+S720590,Iowa,2017-06-18,Thunderstorm Wind,False,False,True,0.0,0.302734375
+S720712,Iowa,2017-09-20,Thunderstorm Wind,False,False,True,0.0,0.4580078125
+S720751,North Carolina,2017-08-31,Thunderstorm Wind,False,False,True,0.0,0.9794921875
+S720820,North Carolina,2017-08-29,Heavy Rain,False,False,False,0.0,0.0
+S720904,North Carolina,2017-08-05,Thunderstorm Wind,False,False,True,0.0,0.318359375
+S720910,Tennessee,2017-10-10,Thunderstorm Wind,False,False,True,0.0,0.2666015625
+S720935,Iowa,2017-09-23,Hail,False,False,True,0.0,0.3515625
+S721031,North Carolina,2017-08-02,Thunderstorm Wind,False,False,False,0.0,0.0
+S721106,Iowa,2017-08-03,Hail,False,False,True,0.0,0.109375
+S721123,Iowa,2017-08-28,Hail,False,False,True,0.0,0.0634765625
+S721173,North Carolina,2017-10-28,Thunderstorm Wind,False,False,True,0.0,0.69921875
+S721285,Iowa,2017-07-21,Thunderstorm Wind,False,False,True,0.0,0.125
+S721314,Iowa,2017-07-23,Thunderstorm Wind,False,False,True,0.0,0.095703125
+S721595,Iowa,2017-07-23,Thunderstorm Wind,False,False,True,0.0,0.650390625
+S722053,North Carolina,2017-09-05,Hail,False,False,False,0.0,0.0
+S722089,North Carolina,2017-09-20,Thunderstorm Wind,False,False,True,0.0,0.26953125
+S722378,North Carolina,2017-09-11,Tornado,True,False,True,0.13769531250000022,0.70703125
+S722619,North Carolina,2017-09-01,Thunderstorm Wind,False,False,True,0.0,0.166015625
+S722779,North Carolina,2017-09-02,Flash Flood,False,False,False,0.0,0.0
+S723085,North Carolina,2017-10-08,Tornado,False,False,True,0.0,0.232421875
+S723675,North Carolina,2017-10-23,Thunderstorm Wind,False,False,True,0.0,0.076171875
+S724172,Tennessee,2017-11-18,Thunderstorm Wind,False,False,False,0.0,0.0
+S724437,Tennessee,2017-11-07,Thunderstorm Wind,False,False,True,0.0,0.0
+S724587,North Carolina,2017-10-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S724743,North Carolina,2017-10-10,Heavy Rain,False,False,False,0.0,0.0
+S724744,North Carolina,2017-10-11,Heavy Rain,False,False,False,0.0,0.0
+S724893,North Carolina,2017-10-24,Thunderstorm Wind,False,False,False,0.0,0.0
+S725076,North Carolina,2017-10-24,Thunderstorm Wind,False,False,True,0.0,0.42578125
+S725749,Tennessee,2017-11-03,Hail,False,False,True,0.0,0.6337890625
+S726339,North Carolina,2017-12-23,Flood,False,False,False,0.0,0.0
+S726668,North Carolina,2017-11-07,Thunderstorm Wind,False,False,True,0.0,0.482421875
+S726676,Tennessee,2017-12-23,Thunderstorm Wind,False,False,True,0.0,0.3056640625
+S727603,Tennessee,2017-11-03,Hail,False,False,True,0.0,0.7080078125
+S727793,North Carolina,2017-11-07,Heavy Rain,False,False,False,0.0,0.005859375
+S730108,Tennessee,2017-12-22,Flash Flood,False,False,True,0.0,0.6103515625
+S730443,North Carolina,2018-02-10,Flood,False,False,False,0.0,0.0
+S732627,North Carolina,2018-02-28,Tornado,False,False,True,0.0,0.4921875
+S732676,North Carolina,2017-12-20,Tornado,False,False,True,0.0,0.8193359375
+S732928,North Carolina,2018-03-01,Thunderstorm Wind,False,False,True,0.0,0.53125
+S734108,Tennessee,2018-01-22,Thunderstorm Wind,False,False,True,0.0,1.0
+S734494,North Carolina,2018-01-13,Thunderstorm Wind,False,False,False,0.0,0.0
+S735055,North Carolina,2018-02-11,Flood,False,False,False,0.0,0.0
+S735100,North Carolina,2018-03-18,Thunderstorm Wind,False,False,False,0.0,0.0
+S735104,North Carolina,2018-03-18,Hail,False,False,True,0.0,0.279296875
+S736588,North Carolina,2018-02-25,Thunderstorm Wind,False,False,False,0.0,0.0
+S736727,North Carolina,2018-02-25,Flood,False,False,False,0.0,0.0
+S737567,North Carolina,2018-02-07,Thunderstorm Wind,False,False,True,0.0,0.9150390625
+S738334,Tennessee,2018-02-25,Thunderstorm Wind,False,False,False,0.0,0.0
+S738683,North Carolina,2018-04-04,Thunderstorm Wind,False,False,False,0.0,0.0
+S738786,North Carolina,2018-04-04,Thunderstorm Wind,False,False,False,0.0,0.0
+S739870,Tennessee,2018-03-19,Thunderstorm Wind,True,False,True,0.007595486111111002,0.43359375
+S739927,Tennessee,2018-03-17,Hail,False,False,True,0.0,0.3857421875
+S740140,Tennessee,2018-03-24,Thunderstorm Wind,False,False,True,0.0,0.3955078125
+S740611,Tennessee,2018-04-14,Tornado,False,False,True,0.0,1.0
+S740708,Tennessee,2018-04-04,Thunderstorm Wind,False,False,True,0.0,0.388671875
+S740760,North Carolina,2018-04-04,Thunderstorm Wind,False,False,True,0.0,0.435546875
+S740967,Tennessee,2018-02-24,Thunderstorm Wind,False,False,True,0.0,0.80859375
+S742048,Iowa,2018-04-13,Hail,False,False,True,0.0,0.21875
+S742431,Tennessee,2018-03-11,Hail,True,False,True,0.3625488281249986,0.8486328125
+S743130,Tennessee,2018-04-03,Hail,False,False,True,0.0,0.3544921875
+S743213,Tennessee,2018-03-19,Hail,False,False,True,0.0,0.740234375
+S743475,North Carolina,2018-03-20,Thunderstorm Wind,False,False,True,0.0,0.6669921875
+S743504,North Carolina,2018-03-20,Thunderstorm Wind,False,False,True,0.0,0.7978515625
+S743919,Iowa,2018-05-03,Hail,False,False,True,0.0,0.1630859375
+S744430,North Carolina,2018-04-15,Thunderstorm Wind,False,False,True,0.0,0.490234375
+S744454,North Carolina,2018-03-20,Hail,False,True,True,0.0,0.681640625
+S744588,Tennessee,2018-03-01,Flood,False,False,True,0.0,0.8623046875
+S746728,Tennessee,2018-05-17,Hail,False,False,True,0.0,0.7373046875
+S746737,Iowa,2018-05-24,Thunderstorm Wind,False,False,True,0.0,0.0625
+S746877,Tennessee,2018-05-19,Lightning,False,False,False,0.0,0.0
+S747135,Iowa,2018-05-28,Hail,False,False,True,0.0,0.0
+S747224,Iowa,2018-05-27,Hail,False,False,True,0.0,0.603515625
+S747311,Iowa,2018-05-02,Hail,False,False,True,0.0,0.39453125
+S748059,Iowa,2018-05-29,Thunderstorm Wind,False,False,True,0.0,0.1806640625
+S748428,North Carolina,2018-03-29,Lightning,False,False,False,0.0,0.0
+S748447,North Carolina,2018-03-01,Flash Flood,False,False,True,0.0,0.08203125
+S748619,North Carolina,2018-04-15,Thunderstorm Wind,False,False,False,0.0,0.0
+S748707,Tennessee,2018-05-06,Hail,False,False,False,0.0,0.0
+S748746,Iowa,2018-04-18,Hail,False,False,True,0.0,0.8125
+S748766,Iowa,2018-04-14,Hail,True,False,True,0.408040364583329,0.8369140625
+S748972,Tennessee,2018-04-03,Hail,False,False,True,0.0,0.7880859375
+S749250,North Carolina,2018-05-20,Thunderstorm Wind,False,False,True,0.0,0.4833984375
+S749303,North Carolina,2018-04-04,Thunderstorm Wind,False,False,False,0.0,0.0
+S749386,Tennessee,2018-04-04,Thunderstorm Wind,False,False,False,0.0,0.0
+S749715,Iowa,2018-05-14,Hail,False,False,True,0.0,0.8828125
+S749724,Iowa,2018-05-13,Hail,False,False,True,0.0,0.5439453125
+S749732,Iowa,2018-05-03,Hail,False,False,True,0.0,0.36328125
+S750044,Iowa,2018-05-10,Hail,False,False,True,0.0,0.09765625
+S750090,Iowa,2018-05-13,Hail,False,False,True,0.0,0.609375
+S750292,Iowa,2018-03-05,Lightning,False,False,True,0.0,0.5712890625
+S750448,North Carolina,2018-05-25,Thunderstorm Wind,False,False,True,0.0,0.935546875
+S750791,Iowa,2018-06-09,Flash Flood,False,False,True,0.0,0.576171875
+S750874,Tennessee,2018-04-14,Thunderstorm Wind,False,False,True,0.0,0.2568359375
+S751097,Tennessee,2018-05-20,Hail,True,False,True,0.24967447916666627,0.40625
+S751111,North Carolina,2018-04-24,Thunderstorm Wind,False,False,True,0.0,0.091796875
+S751155,North Carolina,2018-04-05,Thunderstorm Wind,False,False,True,0.0,0.6435546875
+S751231,Tennessee,2018-06-01,Tornado,True,False,True,0.2619357638888894,0.361328125
+S751338,Tennessee,2018-05-31,Thunderstorm Wind,False,False,False,0.0,0.0
+S752672,Iowa,2018-05-26,Thunderstorm Wind,False,False,True,0.0,0.341796875
+S752906,North Carolina,2018-04-15,Thunderstorm Wind,False,False,True,0.0,0.69921875
+S753251,Iowa,2018-04-13,Hail,False,False,True,0.0,0.4775390625
+S753362,North Carolina,2018-04-27,Hail,False,False,True,0.0,0.3955078125
+S753487,North Carolina,2018-05-20,Tornado,False,False,False,0.0,0.0
+S753533,North Carolina,2018-05-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S753568,North Carolina,2018-04-15,Thunderstorm Wind,False,False,True,0.0,0.05859375
+S753605,Iowa,2018-05-26,Hail,False,False,True,0.0,0.90234375
+S753645,North Carolina,2018-06-24,Thunderstorm Wind,False,False,True,0.0,0.0458984375
+S753663,North Carolina,2018-06-17,Thunderstorm Wind,False,False,False,0.0,0.0
+S753745,North Carolina,2018-04-16,Flash Flood,False,False,True,0.0,0.0224609375
+S753808,North Carolina,2018-06-09,Thunderstorm Wind,False,False,False,0.0,0.0
+S753981,Tennessee,2018-05-19,Hail,True,False,True,0.30664062499999856,0.41015625
+S754084,Tennessee,2018-05-21,Thunderstorm Wind,False,False,True,0.0,0.5146484375
+S754123,Tennessee,2018-05-17,Heavy Rain,False,False,True,0.0,0.8232421875
+S754301,Tennessee,2018-05-30,Thunderstorm Wind,False,False,True,0.0,0.53125
+S754426,North Carolina,2018-06-10,Thunderstorm Wind,False,False,False,0.0,0.0
+S754452,Iowa,2018-05-28,Thunderstorm Wind,False,False,True,0.0,0.65625
+S754681,North Carolina,2018-04-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S754723,Tennessee,2018-05-17,Flood,False,False,True,0.0,0.4765625
+S754915,North Carolina,2018-06-24,Thunderstorm Wind,False,False,True,0.0,0.21875
+S755028,North Carolina,2018-06-25,Thunderstorm Wind,False,False,False,0.0,0.0
+S755299,North Carolina,2018-06-12,Thunderstorm Wind,False,False,False,0.0,0.0
+S755306,North Carolina,2018-06-19,Thunderstorm Wind,False,False,False,0.0,0.0
+S755587,North Carolina,2018-05-23,Hail,False,False,False,0.0,0.0
+S755616,North Carolina,2018-05-21,Thunderstorm Wind,False,False,False,0.0,0.0
+S755964,Iowa,2018-06-10,Hail,False,True,True,0.0,0.7333984375
+S756000,Iowa,2018-06-14,Thunderstorm Wind,False,False,True,0.0,0.84375
+S756112,North Carolina,2018-07-04,Thunderstorm Wind,False,False,False,0.0,0.0
+S756494,North Carolina,2018-05-06,Heavy Rain,False,False,False,0.0,0.0
+S756528,Tennessee,2018-05-06,Hail,False,False,True,0.0,0.9765625
+S756873,Tennessee,2018-06-25,Thunderstorm Wind,False,False,True,0.0,0.1015625
+S756899,North Carolina,2018-05-07,Hail,False,False,True,0.0,0.01953125
+S756906,Tennessee,2018-06-26,Hail,False,False,True,0.0,0.2919921875
+S757071,Iowa,2018-05-01,Hail,True,False,True,0.1987304687499972,0.6875
+S757127,North Carolina,2018-05-31,Hail,False,False,True,0.0,0.322265625
+S757321,Iowa,2018-05-31,Thunderstorm Wind,False,False,True,0.0,0.123046875
+S757342,Iowa,2018-06-10,Thunderstorm Wind,False,False,True,0.0,0.2421875
+S757375,Iowa,2018-06-10,Thunderstorm Wind,False,False,True,0.0,0.0654296875
+S757388,Iowa,2018-06-18,Heavy Rain,False,False,True,0.0,0.0537109375
+S757563,North Carolina,2018-05-31,Thunderstorm Wind,False,False,False,0.0,0.0
+S757610,Iowa,2018-05-09,Lightning,False,False,True,0.0,0.4052734375
+S757633,North Carolina,2018-05-31,Thunderstorm Wind,False,False,False,0.0,0.0
+S757649,Tennessee,2018-05-16,Hail,False,False,True,0.0,1.0
+S757738,Iowa,2018-06-19,Thunderstorm Wind,False,False,True,0.0,0.4609375
+S757761,North Carolina,2018-06-26,Flood,False,False,False,0.0,0.0
+S757778,North Carolina,2018-06-26,Thunderstorm Wind,False,False,False,0.0,0.0
+S757806,Iowa,2018-05-30,Heavy Rain,False,False,True,0.0,0.1611328125
+S757836,Iowa,2018-06-02,Thunderstorm Wind,False,False,True,0.0,0.59375
+S758229,Tennessee,2018-05-07,Hail,False,False,True,0.0,0.9287109375
+S758251,Iowa,2018-05-14,Thunderstorm Wind,True,False,True,0.35937500000000405,0.7392578125
+S758408,Iowa,2018-06-09,Thunderstorm Wind,False,True,True,0.0,0.5908203125
+S758525,North Carolina,2018-07-21,Thunderstorm Wind,False,False,False,0.0,0.0
+S758587,North Carolina,2018-05-17,Flood,False,False,False,0.0,0.0
+S758694,Iowa,2018-06-06,Hail,False,False,True,0.0,0.7373046875
+S758747,Iowa,2018-06-06,Thunderstorm Wind,True,False,True,0.2628580729166635,0.90625
+S758848,North Carolina,2018-05-06,Thunderstorm Wind,False,False,False,0.0,0.0
+S758899,North Carolina,2018-07-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S758947,Iowa,2018-07-19,Funnel Cloud,True,False,True,0.15494791666666552,0.28125
+S759211,Tennessee,2018-06-12,Flash Flood,False,False,True,0.0,0.33984375
+S759316,North Carolina,2018-06-18,Thunderstorm Wind,False,False,True,0.0,0.154296875
+S759406,North Carolina,2018-05-12,Hail,False,False,True,0.0,0.73046875
+S759422,North Carolina,2018-05-18,Flash Flood,False,False,True,0.0,0.8662109375
+S759434,North Carolina,2018-05-29,Thunderstorm Wind,False,False,True,0.0,0.3984375
+S759661,North Carolina,2018-05-18,Flash Flood,False,False,False,0.0,0.0
+S759674,Iowa,2018-06-15,Thunderstorm Wind,False,False,True,0.0,0.1787109375
+S760043,North Carolina,2018-06-08,Hail,False,False,True,0.0,0.9462890625
+S760065,North Carolina,2018-06-09,Thunderstorm Wind,True,False,True,0.2412109375000003,0.58984375
+S760291,North Carolina,2018-06-15,Thunderstorm Wind,False,False,True,0.0,0.5615234375
+S760385,Iowa,2018-05-09,Hail,False,False,True,0.0,0.5126953125
+S760389,Iowa,2018-05-23,Hail,False,False,True,0.0,0.5771484375
+S760511,North Carolina,2018-06-20,Thunderstorm Wind,False,False,True,0.0,0.556640625
+S760529,North Carolina,2018-06-23,Thunderstorm Wind,False,False,True,0.0,0.5537109375
+S760534,North Carolina,2018-06-16,Thunderstorm Wind,False,False,True,0.0,0.49609375
+S760707,Iowa,2018-05-30,Thunderstorm Wind,False,False,True,0.0,0.638671875
+S760916,North Carolina,2018-06-23,Thunderstorm Wind,False,False,True,0.0,0.34375
+S760961,North Carolina,2018-06-17,Thunderstorm Wind,False,False,True,0.0,0.7578125
+S760982,North Carolina,2018-05-18,Flash Flood,False,False,False,0.0,0.0
+S760989,Iowa,2018-05-30,Funnel Cloud,False,False,True,0.0,0.462890625
+S761037,Tennessee,2018-05-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S761134,North Carolina,2018-07-30,Thunderstorm Wind,False,False,False,0.0,0.0
+S761332,North Carolina,2018-05-22,Flash Flood,False,False,False,0.0,0.0
+S761369,Tennessee,2018-05-29,Thunderstorm Wind,False,False,True,0.0,0.1669921875
+S761732,North Carolina,2018-05-24,Flash Flood,False,False,True,0.0,0.9326171875
+S761780,Iowa,2018-06-26,Funnel Cloud,False,False,True,0.0,0.431640625
+S762096,North Carolina,2018-08-01,Flash Flood,False,False,False,0.0,0.0
+S762188,Iowa,2018-06-13,Hail,False,False,True,0.0,0.76953125
+S762491,Iowa,2018-07-13,Thunderstorm Wind,False,False,True,0.0,0.79296875
+S762510,Iowa,2018-07-15,Flash Flood,False,False,True,0.0,0.7734375
+S762596,Iowa,2018-08-03,Hail,False,False,True,0.0,0.087890625
+S762816,North Carolina,2018-06-25,Thunderstorm Wind,False,False,True,0.0,0.6845703125
+S763118,North Carolina,2018-06-26,Thunderstorm Wind,True,False,True,0.24007161458333226,0.7109375
+S763164,North Carolina,2018-06-26,Thunderstorm Wind,False,False,True,0.0,0.51953125
+S763177,North Carolina,2018-06-30,Thunderstorm Wind,False,False,True,0.0,0.46484375
+S763595,Iowa,2018-06-16,Hail,False,False,True,0.0,0.0703125
+S763669,Iowa,2018-06-21,Funnel Cloud,False,False,True,0.0,0.8125
+S763702,Tennessee,2018-08-06,Thunderstorm Wind,True,False,True,0.03504774305555545,0.3935546875
+S763725,Tennessee,2018-06-22,Thunderstorm Wind,False,False,True,0.0,0.328125
+S763749,Tennessee,2018-06-22,Thunderstorm Wind,False,False,True,0.0,0.365234375
+S763835,North Carolina,2018-06-01,Thunderstorm Wind,False,False,True,0.0,0.51953125
+S763905,North Carolina,2018-07-05,Thunderstorm Wind,False,False,False,0.0,0.0
+S763943,North Carolina,2018-07-02,Flood,False,False,False,0.0,0.0
+S764054,Iowa,2018-06-26,Tornado,False,False,True,0.0,0.19140625
+S764096,North Carolina,2018-07-20,Hail,False,False,False,0.0,0.0
+S764250,North Carolina,2018-07-21,Thunderstorm Wind,False,False,False,0.0,0.0
+S764359,North Carolina,2018-06-25,Thunderstorm Wind,False,False,True,0.0,0.458984375
+S764428,Tennessee,2018-07-20,Thunderstorm Wind,False,False,True,0.0,0.71484375
+S764481,Iowa,2018-06-09,Hail,False,False,True,0.0,0.5439453125
+S764506,Iowa,2018-06-14,Flash Flood,False,False,True,0.0,0.65625
+S764552,Iowa,2018-07-14,Thunderstorm Wind,False,False,True,0.0,0.2509765625
+S764593,North Carolina,2018-06-27,Thunderstorm Wind,False,False,True,0.0,0.3974609375
+S764649,Iowa,2018-06-24,Flash Flood,True,False,True,0.16102430555555977,0.51171875
+S764780,Tennessee,2018-06-23,Thunderstorm Wind,False,False,True,0.0,0.318359375
+S764784,Tennessee,2018-06-24,Thunderstorm Wind,False,False,True,0.0,0.3056640625
+S764931,Tennessee,2018-06-01,Thunderstorm Wind,False,False,True,0.0,0.076171875
+S764933,Iowa,2018-06-30,Thunderstorm Wind,False,False,True,0.0,0.6806640625
+S764938,Tennessee,2018-06-01,Thunderstorm Wind,False,False,True,0.0,0.681640625
+S765339,Iowa,2018-06-30,Thunderstorm Wind,True,False,True,0.16918945312500094,0.2734375
+S765367,Tennessee,2018-06-18,Thunderstorm Wind,False,False,True,0.0,0.724609375
+S766080,North Carolina,2018-06-02,Thunderstorm Wind,False,False,True,0.0,0.26953125
+S766182,North Carolina,2018-06-22,Thunderstorm Wind,False,False,False,0.0,0.0
+S766450,North Carolina,2018-07-03,Hail,True,False,True,0.0957031249999998,0.638671875
+S766598,Tennessee,2018-06-03,Thunderstorm Wind,False,False,True,0.0,0.720703125
+S767019,North Carolina,2018-08-16,Hail,False,False,False,0.0,0.0
+S767026,North Carolina,2018-08-18,Flash Flood,False,False,False,0.0,0.0
+S767057,Iowa,2018-05-26,Hail,False,False,True,0.0,0.9091796875
+S767060,North Carolina,2018-07-26,Thunderstorm Wind,False,False,True,0.0,0.4375
+S767072,North Carolina,2018-07-29,Heavy Rain,False,False,True,0.0,0.5576171875
+S767082,Iowa,2018-05-27,Hail,False,False,True,0.0,0.509765625
+S767445,North Carolina,2018-08-06,Thunderstorm Wind,False,False,True,0.0,0.740234375
+S767497,North Carolina,2018-08-09,Thunderstorm Wind,False,False,True,0.0,0.7109375
+S767563,Tennessee,2018-06-21,Thunderstorm Wind,False,False,True,0.0,0.3994140625
+S767827,North Carolina,2018-08-01,Lightning,False,False,False,0.0,0.0
+S767888,North Carolina,2018-08-02,Thunderstorm Wind,False,False,False,0.0,0.0
+S767994,North Carolina,2018-06-03,Thunderstorm Wind,False,False,True,0.0,0.171875
+S768041,Tennessee,2018-06-08,Hail,False,False,True,0.0,0.935546875
+S768057,Tennessee,2018-06-09,Thunderstorm Wind,True,False,True,0.03521050347222308,0.8349609375
+S768306,Tennessee,2018-06-13,Thunderstorm Wind,False,False,True,0.0,0.7412109375
+S768317,North Carolina,2018-06-10,Thunderstorm Wind,False,False,False,0.0,0.0
+S768321,Tennessee,2018-06-24,Hail,False,False,True,0.0,0.736328125
+S768343,Tennessee,2018-06-23,Thunderstorm Wind,False,False,True,0.0,0.7890625
+S768355,Tennessee,2018-06-25,Thunderstorm Wind,False,False,True,0.0,0.9765625
+S768395,North Carolina,2018-06-26,Thunderstorm Wind,False,False,True,0.0,0.14453125
+S768497,North Carolina,2018-08-12,Thunderstorm Wind,False,False,False,0.0,0.0
+S768594,North Carolina,2018-08-13,Hail,False,False,False,0.0,0.0
+S768758,North Carolina,2018-06-22,Lightning,False,False,False,0.0,0.0
+S768815,North Carolina,2018-06-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S768971,Tennessee,2018-06-15,Hail,False,False,False,0.0,0.0
+S768999,Tennessee,2018-06-17,Thunderstorm Wind,False,False,False,0.0,0.0
+S769004,North Carolina,2018-06-17,Hail,False,False,True,0.0,0.01171875
+S769324,North Carolina,2018-06-25,Thunderstorm Wind,False,False,True,0.0,0.046875
+S769398,North Carolina,2018-06-23,Hail,False,False,False,0.0,0.0
+S769414,North Carolina,2018-06-22,Thunderstorm Wind,False,False,True,0.0,0.6806640625
+S769422,Tennessee,2018-06-14,Hail,False,False,True,0.0,0.8662109375
+S769497,North Carolina,2018-07-16,Lightning,False,False,True,0.0,0.537109375
+S769506,Tennessee,2018-06-03,Thunderstorm Wind,False,False,True,0.0,0.7939453125
+S769535,North Carolina,2018-07-13,Thunderstorm Wind,False,False,True,0.0,0.9677734375
+S769567,North Carolina,2018-06-24,Thunderstorm Wind,False,False,False,0.0,0.0
+S769613,Iowa,2018-06-01,Thunderstorm Wind,False,False,True,0.0,0.8681640625
+S769858,North Carolina,2018-06-26,Thunderstorm Wind,False,False,True,0.0,0.072265625
+S770037,Iowa,2018-08-24,Hail,False,False,True,0.0,0.0537109375
+S770137,Iowa,2018-06-17,Thunderstorm Wind,False,False,True,0.0,0.2294921875
+S770287,North Carolina,2018-06-02,Thunderstorm Wind,False,True,True,0.0,0.77734375
+S770438,North Carolina,2018-06-27,Flood,False,False,False,0.0,0.0
+S770467,North Carolina,2018-06-27,Thunderstorm Wind,True,False,True,0.08110894097222182,0.3046875
+S770938,Tennessee,2018-08-07,Thunderstorm Wind,False,False,False,0.0,0.0
+S771110,Tennessee,2018-07-31,Tornado,False,False,True,0.0,0.056640625
+S771220,North Carolina,2018-08-30,Lightning,False,False,False,0.0,0.0
+S771395,North Carolina,2018-08-31,Thunderstorm Wind,False,False,False,0.0,0.0
+S771447,North Carolina,2018-08-08,Thunderstorm Wind,False,False,True,0.0,0.05078125
+S771610,Iowa,2018-06-19,Thunderstorm Wind,True,False,True,0.03428819444444423,0.875
+S771924,Iowa,2018-06-23,Hail,False,False,True,0.0,0.8779296875
+S772400,Iowa,2018-08-27,Thunderstorm Wind,False,False,True,0.0,0.3994140625
+S772435,Iowa,2018-08-31,Hail,False,False,True,0.0,0.125
+S772561,Iowa,2018-07-04,Thunderstorm Wind,False,False,True,0.0,0.33984375
+S772596,Iowa,2018-07-13,Thunderstorm Wind,False,False,True,0.0,0.1416015625
+S773028,Iowa,2018-07-03,Flash Flood,False,False,True,0.0,0.2265625
+S773052,Tennessee,2018-07-05,Thunderstorm Wind,False,False,True,0.0,0.2958984375
+S773082,Iowa,2018-07-04,Thunderstorm Wind,False,False,True,0.0,0.59375
+S773138,Iowa,2018-07-10,Hail,False,False,True,0.0,0.607421875
+S773151,Iowa,2018-07-12,Thunderstorm Wind,False,False,True,0.0,0.3681640625
+S773261,Tennessee,2018-09-07,Flash Flood,False,False,False,0.0,0.0
+S773296,Iowa,2018-07-05,Lightning,False,False,True,0.0,0.2509765625
+S773300,Iowa,2018-07-05,Thunderstorm Wind,False,False,True,0.0,0.0205078125
+S773374,Iowa,2018-07-01,Thunderstorm Wind,False,False,True,0.0,0.041015625
+S773390,Iowa,2018-07-25,Hail,False,False,True,0.0,0.06640625
+S773397,Tennessee,2018-07-15,Thunderstorm Wind,False,False,True,0.0,0.34765625
+S773436,Iowa,2018-07-14,Thunderstorm Wind,False,False,True,0.0,0.087890625
+S773558,Iowa,2018-07-30,Funnel Cloud,False,False,True,0.0,0.4697265625
+S773659,Tennessee,2018-07-20,Thunderstorm Wind,True,False,True,0.04947916666666879,0.6787109375
+S773913,Iowa,2018-07-25,Thunderstorm Wind,False,False,True,0.0,0.4931640625
+S773991,Iowa,2018-07-29,Funnel Cloud,False,False,True,0.0,0.75
+S774309,Iowa,2018-07-20,Hail,True,False,True,0.38492838541666763,0.8134765625
+S774494,North Carolina,2018-07-11,Hail,False,False,False,0.0,0.0
+S774596,North Carolina,2018-07-04,Thunderstorm Wind,False,False,True,0.0,0.6982421875
+S774706,North Carolina,2018-07-28,Thunderstorm Wind,False,False,False,0.0,0.0
+S774731,Iowa,2018-07-03,Hail,True,False,True,0.014621310763886373,0.2578125
+S774789,North Carolina,2018-07-18,Flash Flood,False,False,True,0.0,0.0205078125
+S774794,Iowa,2018-07-10,Hail,False,False,True,0.0,0.01171875
+S774986,Iowa,2018-08-01,Hail,False,False,True,0.0,0.1279296875
+S775029,North Carolina,2018-07-07,Flash Flood,False,False,False,0.0,0.0
+S775535,North Carolina,2018-07-21,Thunderstorm Wind,False,False,True,0.0,0.1728515625
+S775595,North Carolina,2018-07-29,Flash Flood,False,False,False,0.0,0.0
+S775664,Tennessee,2018-07-18,Flash Flood,False,False,True,0.0,0.919921875
+S775665,Tennessee,2018-07-18,Flash Flood,False,False,True,0.0,0.875
+S775686,Tennessee,2018-07-21,Thunderstorm Wind,True,False,True,0.17456054687499895,0.8017578125
+S776032,North Carolina,2018-07-22,Thunderstorm Wind,False,False,False,0.0,0.0
+S776166,North Carolina,2018-07-12,Lightning,False,False,True,0.0,0.134765625
+S776189,North Carolina,2018-07-22,Hail,False,False,True,0.0,0.0673828125
+S776431,North Carolina,2018-07-24,Heavy Rain,False,False,True,0.0,0.181640625
+S776826,North Carolina,2018-07-21,Thunderstorm Wind,False,False,True,0.0,0.3681640625
+S776861,North Carolina,2018-07-22,Hail,False,True,True,0.0,0.58984375
+S776863,North Carolina,2018-07-21,Thunderstorm Wind,False,False,True,0.0,0.8583984375
+S776908,North Carolina,2018-07-18,Thunderstorm Wind,False,False,True,0.0,0.904296875
+S776909,North Carolina,2018-07-20,Flash Flood,False,False,True,0.0,0.7060546875
+S776922,North Carolina,2018-07-10,Funnel Cloud,False,False,True,0.0,0.0029296875
+S776924,North Carolina,2018-07-26,Hail,False,False,True,0.0,0.6572265625
+S777270,North Carolina,2018-07-21,Thunderstorm Wind,False,False,True,0.0,0.0185546875
+S777421,Iowa,2018-08-01,Hail,False,False,True,0.0,0.775390625
+S777436,Iowa,2018-08-05,Thunderstorm Wind,False,False,True,0.0,0.7744140625
+S777438,Iowa,2018-07-01,Thunderstorm Wind,False,False,True,0.0,0.4921875
+S777446,Iowa,2018-08-06,Thunderstorm Wind,False,False,True,0.0,0.90625
+S777654,Iowa,2018-08-24,Hail,False,False,True,0.0,0.5869140625
+S777662,Iowa,2018-08-27,Thunderstorm Wind,False,False,True,0.0,0.65625
+S777815,North Carolina,2018-08-01,Tornado,True,False,True,0.00021701388888894593,0.673828125
+S777824,North Carolina,2018-08-07,Thunderstorm Wind,False,False,True,0.0,0.705078125
+S777891,North Carolina,2018-08-03,Thunderstorm Wind,False,False,True,0.0,0.109375
+S777899,North Carolina,2018-09-01,Flash Flood,False,False,False,0.0,0.0
+S777931,North Carolina,2018-08-08,Thunderstorm Wind,False,True,True,0.0,0.5146484375
+S777954,North Carolina,2018-08-09,Thunderstorm Wind,False,False,True,0.0,0.5009765625
+S777965,North Carolina,2018-08-18,Thunderstorm Wind,False,False,True,0.0,0.3115234375
+S778114,Tennessee,2018-08-20,Hail,False,False,True,0.0,0.703125
+S778203,Tennessee,2018-08-06,Thunderstorm Wind,False,False,True,0.0,0.94921875
+S778207,Tennessee,2018-08-08,Heavy Rain,False,False,True,0.0,0.9326171875
+S778397,Iowa,2018-08-28,Thunderstorm Wind,False,False,True,0.0,0.0634765625
+S779041,Iowa,2018-08-29,Thunderstorm Wind,False,False,True,0.0,0.1337890625
+S779071,Iowa,2018-08-05,Hail,False,False,True,0.0,0.484375
+S779430,Iowa,2018-09-01,Flash Flood,False,False,True,0.0,0.8740234375
+S779848,North Carolina,2018-09-01,Thunderstorm Wind,False,False,False,0.0,0.0
+S779949,Tennessee,2018-08-17,Flash Flood,False,False,True,0.0,0.8125
+S780031,North Carolina,2018-08-11,Thunderstorm Wind,False,False,True,0.0,0.0751953125
+S780076,North Carolina,2018-08-13,Thunderstorm Wind,False,False,True,0.0,0.154296875
+S780084,North Carolina,2018-08-14,Thunderstorm Wind,False,False,False,0.0,0.0
+S780101,North Carolina,2018-08-19,Thunderstorm Wind,False,False,True,0.0,0.078125
+S780148,North Carolina,2018-08-06,Thunderstorm Wind,False,False,True,0.0,0.0244140625
+S780149,North Carolina,2018-08-07,Thunderstorm Wind,False,False,False,0.0,0.0
+S780286,Iowa,2018-09-05,Flood,False,False,True,0.0,0.7431640625
+S780379,North Carolina,2018-09-16,Flash Flood,False,False,True,0.0,0.287109375
+S780567,Iowa,2018-08-14,Flash Flood,False,False,True,0.0,0.4931640625
+S780574,Iowa,2018-08-16,Flash Flood,False,False,True,0.0,0.3994140625
+S780590,Iowa,2018-08-19,Flash Flood,False,False,True,0.0,0.5
+S780705,North Carolina,2018-08-09,Thunderstorm Wind,False,False,True,0.0,0.783203125
+S780880,Tennessee,2018-07-14,Hail,False,False,True,0.0,0.59375
+S780883,Iowa,2018-08-07,Hail,False,False,True,0.0,0.0
+S780930,Iowa,2018-08-17,Hail,False,False,True,0.0,0.322265625
+S780955,Iowa,2018-08-07,Thunderstorm Wind,False,False,True,0.0,0.7666015625
+S781047,Iowa,2018-08-05,Hail,False,False,True,0.0,0.5869140625
+S781110,North Carolina,2018-08-18,Thunderstorm Wind,False,False,True,0.0,0.78125
+S781170,North Carolina,2018-08-20,Flash Flood,False,False,False,0.0,0.0
+S781198,Iowa,2018-09-20,Flash Flood,False,False,True,0.0,0.6806640625
+S781438,Iowa,2018-08-28,Hail,False,False,True,0.0,0.5869140625
+S781525,Iowa,2018-08-26,Thunderstorm Wind,False,False,True,0.0,0.17578125
+S781535,Iowa,2018-08-16,Tornado,False,False,True,0.0,0.677734375
+S781767,North Carolina,2018-08-08,Thunderstorm Wind,False,False,True,0.0,0.0546875
+S782000,North Carolina,2018-08-02,Thunderstorm Wind,False,False,False,0.0,0.0
+S782089,Iowa,2018-08-20,Tornado,False,False,True,0.0,0.57421875
+S782100,North Carolina,2018-08-08,Lightning,False,False,False,0.0,0.0
+S782114,North Carolina,2018-08-30,Thunderstorm Wind,False,False,False,0.0,0.0
+S782131,North Carolina,2018-08-11,Thunderstorm Wind,False,False,False,0.0,0.0
+S782134,North Carolina,2018-08-21,Thunderstorm Wind,False,False,True,0.0,0.431640625
+S782378,Iowa,2018-08-28,Thunderstorm Wind,True,False,True,0.37133789062499667,0.8876953125
+S782450,North Carolina,2018-08-20,Flood,False,False,False,0.0,0.0
+S782460,Iowa,2018-08-07,Funnel Cloud,False,False,True,0.0,0.33203125
+S782580,North Carolina,2018-08-08,Thunderstorm Wind,False,False,False,0.0,0.0
+S782741,Iowa,2018-09-05,Thunderstorm Wind,False,False,True,0.0,0.064453125
+S782841,North Carolina,2018-08-15,Thunderstorm Wind,False,False,False,0.0,0.0
+S782853,North Carolina,2018-08-17,Flash Flood,False,False,False,0.0,0.0
+S782969,Iowa,2018-09-20,Tornado,False,False,True,0.0,0.2431640625
+S783744,Tennessee,2018-09-08,Thunderstorm Wind,False,False,False,0.0,0.0
+S783860,North Carolina,2018-09-15,Flood,False,False,True,0.0,0.041015625
+S783926,Iowa,2018-09-21,Thunderstorm Wind,False,False,False,0.0,0.0
+S783949,Tennessee,2018-09-08,Flash Flood,False,False,True,0.0,0.9072265625
+S784015,Tennessee,2018-09-08,Flash Flood,False,False,True,0.0,0.99609375
+S784389,Iowa,2018-10-06,Thunderstorm Wind,False,False,True,0.0,0.0
+S784555,Tennessee,2018-09-06,Flash Flood,False,False,True,0.0,0.7822265625
+S784749,Iowa,2018-09-02,Lightning,False,False,True,0.0,0.16796875
+S784827,Iowa,2018-09-20,Thunderstorm Wind,True,False,True,0.04443359375000003,0.65625
+S784856,North Carolina,2018-09-16,Tornado,False,False,True,0.0,0.16015625
+S784860,North Carolina,2018-09-16,Tornado,False,False,True,0.0,0.287109375
+S784978,North Carolina,2018-09-13,Tornado,False,False,False,0.0,0.0
+S784980,North Carolina,2018-09-14,Tornado,False,False,True,0.0,0.0107421875
+S784984,North Carolina,2018-09-15,Tornado,False,False,True,0.0,0.021484375
+S785028,Iowa,2018-09-03,Thunderstorm Wind,False,False,True,0.0,0.029296875
+S785115,Tennessee,2018-09-13,Thunderstorm Wind,False,False,True,0.0,0.37109375
+S785229,North Carolina,2018-10-31,Tornado,False,False,False,0.0,0.0
+S785385,North Carolina,2018-09-02,Thunderstorm Wind,False,False,True,0.0,0.05078125
+S785816,North Carolina,2018-09-23,Flash Flood,False,False,False,0.0,0.0
+S785959,North Carolina,2018-09-02,Thunderstorm Wind,False,False,True,0.0,0.052734375
+S786182,North Carolina,2018-09-17,Tornado,False,False,False,0.0,0.0
+S786755,North Carolina,2018-09-24,Tornado,False,False,True,0.0,0.064453125
+S786907,North Carolina,2018-09-17,Tornado,False,False,False,0.0,0.0
+S787044,Iowa,2018-09-03,Tornado,False,False,True,0.0,0.84765625
+S787165,North Carolina,2018-09-30,Flash Flood,False,False,True,0.0,0.123046875
+S787257,North Carolina,2018-09-26,Flash Flood,False,False,True,0.0,0.103515625
+S787572,Iowa,2018-09-02,Thunderstorm Wind,False,False,True,0.0,0.36328125
+S788211,Iowa,2018-10-03,Thunderstorm Wind,False,False,True,0.0,0.2490234375
+S788437,Iowa,2018-10-07,Funnel Cloud,False,False,True,0.0,0.7734375
+S788666,North Carolina,2018-10-11,Flood,False,False,False,0.0,0.0
+S789387,North Carolina,2018-10-11,Tornado,False,False,True,0.0,0.685546875
+S789990,Iowa,2018-10-30,Lightning,False,False,True,0.0,0.23828125
+S790337,North Carolina,2018-10-01,Flood,False,False,True,0.0,0.02734375
+S790338,North Carolina,2018-10-15,Flood,False,False,False,0.0,0.0
+S790513,North Carolina,2018-10-11,Tornado,False,False,False,0.0,0.0
+S790667,Iowa,2018-10-09,Hail,False,True,True,0.0,0.17578125
+S792106,Tennessee,2018-03-19,Tornado,True,False,True,0.07690429687499936,0.484375
+S793011,North Carolina,2019-01-05,Thunderstorm Wind,False,False,False,0.0,0.0
+S793682,North Carolina,2018-11-07,Thunderstorm Wind,False,False,True,0.0,0.9453125
+S794783,North Carolina,2018-11-13,Tornado,False,False,True,0.0,0.0205078125
+S794819,North Carolina,2018-11-24,Thunderstorm Wind,False,False,True,0.0,0.001953125
+S795066,Iowa,2018-12-01,Thunderstorm Wind,False,False,True,0.0,0.4375
+S795231,Tennessee,2018-12-13,Flash Flood,False,False,True,0.0,0.9140625
+S795691,North Carolina,2018-12-14,Flood,False,False,True,0.0,0.732421875
+S796560,North Carolina,2018-12-28,Thunderstorm Wind,False,False,True,0.0,0.5234375
+S796695,Tennessee,2018-12-01,Thunderstorm Wind,False,False,True,0.0,0.4873046875
+S797121,North Carolina,2019-02-13,Heavy Rain,False,False,False,0.0,0.0
+S797468,Tennessee,2019-02-12,Thunderstorm Wind,False,False,True,0.0,0.7509765625
+S797841,North Carolina,2019-02-17,Flood,False,False,False,0.0,0.0
+S798653,North Carolina,2018-12-28,Flood,False,False,True,0.0,0.033203125
+S798671,North Carolina,2018-12-30,Flood,False,False,True,0.0,0.4921875
+S799373,Tennessee,2019-02-20,Flash Flood,False,False,True,0.0,0.814453125
+S799730,Tennessee,2019-02-22,Flash Flood,False,False,True,0.0,0.771484375
+S800227,North Carolina,2019-02-24,Flash Flood,False,False,False,0.0,0.0
+S800348,Tennessee,2019-02-07,Thunderstorm Wind,False,False,True,0.0,0.3837890625
+S801576,North Carolina,2019-02-12,Thunderstorm Wind,False,False,True,0.0,0.556640625
+S802989,Tennessee,2019-03-09,Tornado,True,False,True,0.44311523437500105,0.8388671875
+S803568,North Carolina,2019-02-24,Thunderstorm Wind,False,False,True,0.0,0.80859375
+S803664,North Carolina,2019-02-12,Thunderstorm Wind,True,False,True,0.21419270833333046,0.8671875
+S805291,Tennessee,2019-03-09,Flood,True,False,True,0.0015190972222221867,0.3154296875
+S805917,Tennessee,2019-03-14,Thunderstorm Wind,False,False,True,0.0,0.3095703125
+S805925,Tennessee,2019-03-14,Hail,False,False,False,0.0,0.0
+S806179,North Carolina,2019-04-08,Tornado,False,False,True,0.0,0.5029296875
+S806181,North Carolina,2019-04-07,Hail,False,False,True,0.0,0.40234375
+S807925,Iowa,2019-04-11,Hail,False,False,True,0.0,0.1181640625
+S809593,Tennessee,2019-02-19,Hail,False,False,True,0.0,0.7265625
+S809768,Tennessee,2019-02-23,Thunderstorm Wind,False,False,True,0.0,0.521484375
+S809884,North Carolina,2019-04-08,Hail,False,False,True,0.0,0.482421875
+S810119,North Carolina,2019-03-03,Thunderstorm Wind,False,True,True,0.0,0.89453125
+S810149,North Carolina,2019-02-21,Heavy Rain,False,False,False,0.0,0.0
+S810279,North Carolina,2019-02-07,Flash Flood,False,False,False,0.0,0.0
+S810960,North Carolina,2019-02-20,Flash Flood,False,False,False,0.0,0.0
+S811102,Tennessee,2019-04-06,Thunderstorm Wind,False,False,True,0.0,0.7509765625
+S811290,North Carolina,2019-02-23,Flash Flood,False,False,True,0.0,0.037109375
+S811389,North Carolina,2019-02-24,Flash Flood,False,False,False,0.0,0.0
+S812027,North Carolina,2019-05-02,Hail,False,False,False,0.0,0.0
+S812115,Tennessee,2019-03-09,Tornado,False,False,True,0.0,0.3203125
+S812378,Tennessee,2019-04-24,Hail,False,False,True,0.0,0.3349609375
+S812577,North Carolina,2019-05-09,Thunderstorm Wind,False,False,True,0.0,0.4990234375
+S813123,Tennessee,2019-05-02,Tornado,False,False,True,0.0,0.91796875
+S813266,North Carolina,2019-04-09,Thunderstorm Wind,False,False,True,0.0,0.49609375
+S813299,North Carolina,2019-04-14,Thunderstorm Wind,True,False,True,0.09765625000000161,0.623046875
+S813462,North Carolina,2019-03-30,Thunderstorm Wind,False,False,False,0.0,0.0
+S813465,North Carolina,2019-03-05,Flood,False,False,False,0.0,0.0
+S813542,North Carolina,2019-03-01,Tornado,False,False,True,0.0,0.5126953125
+S814320,North Carolina,2019-05-18,Hail,False,False,True,0.0,0.0107421875
+S814726,Tennessee,2019-05-03,Hail,False,False,True,0.0,0.216796875
+S814732,Tennessee,2019-05-21,Thunderstorm Wind,False,False,True,0.0,0.4853515625
+S814835,North Carolina,2019-03-10,Flash Flood,False,False,True,0.0,0.13671875
+S814850,Tennessee,2019-03-14,Hail,False,False,True,0.0,0.658203125
+S815061,North Carolina,2019-03-15,Tornado,False,False,True,0.0,0.8798828125
+S815085,North Carolina,2019-03-25,Thunderstorm Wind,False,False,True,0.0,0.94140625
+S815425,Tennessee,2019-04-25,Tornado,False,False,True,0.0,0.67578125
+S815466,Tennessee,2019-04-14,Thunderstorm Wind,False,False,True,0.0,0.6103515625
+S815893,Iowa,2019-04-23,Hail,False,False,True,0.0,0.62890625
+S816260,Tennessee,2019-05-29,Thunderstorm Wind,False,False,True,0.0,0.2490234375
+S816338,Tennessee,2019-03-24,Hail,False,False,True,0.0,0.666015625
+S816922,North Carolina,2019-05-30,Thunderstorm Wind,False,False,False,0.0,0.0
+S816963,North Carolina,2019-05-31,Thunderstorm Wind,False,False,False,0.0,0.0
+S817543,Tennessee,2019-05-29,Thunderstorm Wind,False,False,False,0.0,0.0
+S817783,North Carolina,2019-05-19,Thunderstorm Wind,False,False,False,0.0,0.0
+S817952,North Carolina,2019-05-29,Thunderstorm Wind,False,False,False,0.0,0.0
+S818096,North Carolina,2019-05-26,Thunderstorm Wind,False,False,False,0.0,0.0
+S818371,North Carolina,2019-05-27,Thunderstorm Wind,False,False,False,0.0,0.0
+S818385,North Carolina,2019-05-29,Hail,False,False,False,0.0,0.0
+S818563,North Carolina,2019-05-31,Thunderstorm Wind,False,False,False,0.0,0.0
+S819009,North Carolina,2019-05-13,Hail,False,False,False,0.0,0.0
+S819127,Iowa,2019-06-14,Thunderstorm Wind,False,False,True,0.0,0.08203125
+S819164,North Carolina,2019-05-04,Hail,False,False,True,0.0,0.6494140625
+S819187,North Carolina,2019-04-13,Hail,False,False,True,0.0,0.041015625
+S819337,North Carolina,2019-04-15,Tornado,False,False,True,0.0,0.267578125
+S819364,Iowa,2019-05-16,Thunderstorm Wind,False,False,True,0.0,0.1767578125
+S819465,Iowa,2019-05-09,Lightning,False,False,True,0.0,0.3046875
+S819507,Iowa,2019-05-17,Hail,False,False,True,0.0,0.142578125
+S819657,Iowa,2019-05-23,Thunderstorm Wind,False,False,True,0.0,0.41015625
+S819694,Iowa,2019-05-23,Thunderstorm Wind,False,False,True,0.0,0.0
+S819843,North Carolina,2019-04-08,Thunderstorm Wind,False,False,False,0.0,0.0
+S820034,North Carolina,2019-04-15,Thunderstorm Wind,False,False,False,0.0,0.0
+S820227,North Carolina,2019-04-12,Thunderstorm Wind,False,False,False,0.0,0.0
+S820293,North Carolina,2019-04-15,Thunderstorm Wind,False,False,False,0.0,0.0
+S820316,North Carolina,2019-04-14,Thunderstorm Wind,False,False,False,0.0,0.0
+S820456,North Carolina,2019-04-15,Thunderstorm Wind,False,False,False,0.0,0.0
+S820780,North Carolina,2019-06-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S820958,Iowa,2019-05-24,Hail,False,False,True,0.0,0.529296875
+S821032,Iowa,2019-05-26,Thunderstorm Wind,True,False,True,0.2472873263888854,0.466796875
+S821901,North Carolina,2019-04-26,Thunderstorm Wind,False,False,False,0.0,0.0
+S822267,Iowa,2019-05-30,Funnel Cloud,False,False,True,0.0,0.8701171875
+S822352,Tennessee,2019-06-16,Thunderstorm Wind,False,False,True,0.0,0.5595703125
+S822411,Tennessee,2019-06-19,Thunderstorm Wind,False,False,True,0.0,0.2060546875
+S822786,Iowa,2019-07-01,Hail,False,False,True,0.0,0.1806640625
+S822848,North Carolina,2019-06-17,Thunderstorm Wind,False,False,False,0.0,0.0
+S822895,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.01171875
+S822900,North Carolina,2019-06-28,Thunderstorm Wind,False,False,False,0.0,0.0
+S822925,North Carolina,2019-06-24,Thunderstorm Wind,False,False,True,0.0,0.033203125
+S823027,Tennessee,2019-06-21,Thunderstorm Wind,False,False,True,0.0,0.107421875
+S823059,North Carolina,2019-05-31,Hail,False,False,False,0.0,0.0
+S823852,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.681640625
+S823876,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.6689453125
+S823959,Iowa,2019-05-05,Hail,False,False,True,0.0,0.3427734375
+S824090,North Carolina,2019-07-04,Thunderstorm Wind,False,False,True,0.0,0.6220703125
+S824223,North Carolina,2019-06-28,Thunderstorm Wind,False,False,False,0.0,0.0
+S824316,North Carolina,2019-05-04,Thunderstorm Wind,False,False,True,0.0,0.0537109375
+S824376,Iowa,2019-05-29,Hail,True,False,True,0.13888888888888237,0.560546875
+S824425,Tennessee,2019-05-15,Hail,False,False,True,0.0,0.7021484375
+S824470,Iowa,2019-05-29,Tornado,False,False,True,0.0,0.3203125
+S825064,Tennessee,2019-05-18,Thunderstorm Wind,True,False,True,0.2291666666666653,0.837890625
+S825329,Iowa,2019-06-01,Hail,False,False,True,0.0,0.0048828125
+S825590,Iowa,2019-05-17,Thunderstorm Wind,True,False,True,0.3917643229166731,0.8505859375
+S825659,Iowa,2019-05-25,Tornado,False,False,True,0.0,0.7900390625
+S825807,Iowa,2019-05-27,Hail,False,False,True,0.0,0.158203125
+S826087,North Carolina,2019-07-07,Flash Flood,False,False,False,0.0,0.0
+S826092,Iowa,2019-07-12,Thunderstorm Wind,False,False,True,0.0,0.1806640625
+S826503,North Carolina,2019-05-13,Hail,False,False,False,0.0,0.0
+S826657,Tennessee,2019-06-23,Thunderstorm Wind,False,False,True,0.0,0.1044921875
+S826860,Tennessee,2019-05-29,Tornado,False,False,True,0.0,0.75
+S826945,Iowa,2019-07-15,Hail,False,False,True,0.0,0.03125
+S827251,Iowa,2019-06-16,Thunderstorm Wind,False,False,True,0.0,0.189453125
+S827266,Iowa,2019-05-27,Tornado,False,False,True,0.0,0.5625
+S827433,Iowa,2019-04-30,Tornado,False,False,True,0.0,0.3857421875
+S827624,North Carolina,2019-05-05,Thunderstorm Wind,False,False,False,0.0,0.0
+S827958,North Carolina,2019-05-26,Thunderstorm Wind,False,False,False,0.0,0.0
+S828291,North Carolina,2019-05-04,Thunderstorm Wind,False,False,True,0.0,0.306640625
+S828325,North Carolina,2019-05-04,Thunderstorm Wind,True,False,True,0.12152777777777696,0.9775390625
+S828985,Tennessee,2019-06-26,Hail,True,False,True,0.02677408854166087,0.39453125
+S829112,Tennessee,2019-06-23,Thunderstorm Wind,False,False,True,0.0,0.6181640625
+S829196,Iowa,2019-06-01,Hail,False,False,True,0.0,0.111328125
+S829392,Iowa,2019-05-23,Thunderstorm Wind,True,False,True,0.1235351562499998,0.8857421875
+S829732,Iowa,2019-06-04,Hail,False,False,True,0.0,0.33984375
+S829761,North Carolina,2019-05-16,Thunderstorm Wind,False,False,True,0.0,0.6298828125
+S830590,North Carolina,2019-05-12,Thunderstorm Wind,False,False,True,0.0,0.11328125
+S830614,North Carolina,2019-05-31,Thunderstorm Wind,False,False,True,0.0,0.32421875
+S831256,North Carolina,2019-07-20,Thunderstorm Wind,False,False,True,0.0,0.490234375
+S831439,Iowa,2019-05-15,Hail,False,False,True,0.0,0.556640625
+S831443,Iowa,2019-05-18,Hail,False,False,True,0.0,0.2744140625
+S831586,North Carolina,2019-06-01,Flash Flood,False,False,False,0.0,0.0
+S832112,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.9375
+S832711,Tennessee,2019-07-22,Thunderstorm Wind,False,False,True,0.0,0.3046875
+S832876,Iowa,2019-06-28,Hail,True,False,True,0.6804741753472254,0.966796875
+S833769,Iowa,2019-06-04,Thunderstorm Wind,False,False,True,0.0,0.125
+S833802,Iowa,2019-08-05,Hail,False,False,True,0.0,0.025390625
+S833991,Iowa,2019-06-30,Thunderstorm Wind,False,False,True,0.0,0.638671875
+S834169,Iowa,2019-06-09,Tornado,False,False,True,0.0,0.71484375
+S834193,Iowa,2019-06-26,Thunderstorm Wind,True,False,True,0.2536892361111156,0.685546875
+S834294,Iowa,2019-06-27,Hail,False,False,True,0.0,0.59375
+S834459,North Carolina,2019-06-28,Thunderstorm Wind,False,False,False,0.0,0.0
+S834546,Iowa,2019-06-28,Hail,False,False,True,0.0,0.08984375
+S834575,Iowa,2019-06-27,Thunderstorm Wind,False,False,True,0.0,0.0390625
+S834824,North Carolina,2019-06-09,Flash Flood,False,False,False,0.0,0.0
+S834829,North Carolina,2019-06-17,Thunderstorm Wind,False,False,False,0.0,0.0
+S834834,North Carolina,2019-06-18,Flood,False,False,False,0.0,0.0029296875
+S834840,Tennessee,2019-06-22,Thunderstorm Wind,False,False,False,0.0,0.0
+S834984,North Carolina,2019-06-22,Thunderstorm Wind,False,False,False,0.0,0.0
+S835132,Tennessee,2019-06-21,Thunderstorm Wind,False,False,True,0.0,0.921875
+S835225,Iowa,2019-07-28,Tornado,False,False,False,0.0,0.0
+S835368,Iowa,2019-06-30,Thunderstorm Wind,False,False,True,0.0,0.619140625
+S835495,Iowa,2019-08-13,Hail,False,False,True,0.0,0.28125
+S835737,Tennessee,2019-06-27,Thunderstorm Wind,False,False,True,0.0,0.583984375
+S835773,North Carolina,2019-07-02,Thunderstorm Wind,False,False,False,0.0,0.0
+S835806,Iowa,2019-06-02,Thunderstorm Wind,True,False,True,0.13338216145833032,0.7109375
+S836143,Iowa,2019-06-15,Thunderstorm Wind,False,False,True,0.0,0.44921875
+S836260,North Carolina,2019-06-27,Flash Flood,False,False,False,0.0,0.0
+S836519,North Carolina,2019-06-30,Thunderstorm Wind,False,False,False,0.0,0.0
+S836643,North Carolina,2019-06-17,Thunderstorm Wind,False,False,False,0.0,0.0
+S836644,North Carolina,2019-06-18,Thunderstorm Wind,False,False,False,0.0,0.0
+S836910,Iowa,2019-06-30,Heavy Rain,False,False,True,0.0,0.12109375
+S837030,North Carolina,2019-06-02,Hail,False,False,True,0.0,0.14453125
+S837416,North Carolina,2019-08-19,Thunderstorm Wind,False,False,True,0.0,0.43359375
+S837453,Iowa,2019-06-17,Tornado,False,False,True,0.0,0.5556640625
+S837523,Iowa,2019-06-24,Hail,False,False,True,0.0,0.458984375
+S837670,Iowa,2019-06-27,Flash Flood,False,False,True,0.0,0.375
+S837764,North Carolina,2019-05-11,Thunderstorm Wind,False,False,True,0.0,0.4169921875
+S838043,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.365234375
+S838329,Tennessee,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.619140625
+S838836,North Carolina,2019-08-10,Thunderstorm Wind,False,False,True,0.0,0.0498046875
+S838848,Iowa,2019-07-03,Thunderstorm Wind,False,False,True,0.0,0.0986328125
+S839138,Iowa,2019-07-20,Thunderstorm Wind,False,False,True,0.0,0.265625
+S839447,North Carolina,2019-08-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S839458,North Carolina,2019-06-25,Thunderstorm Wind,False,False,True,0.0,0.23046875
+S839573,North Carolina,2019-06-12,Thunderstorm Wind,False,False,True,0.0,0.431640625
+S839592,North Carolina,2019-06-07,Thunderstorm Wind,True,False,True,0.03027343750000148,0.9736328125
+S839667,North Carolina,2019-06-03,Thunderstorm Wind,False,False,False,0.0,0.0
+S839685,Tennessee,2019-07-22,Flash Flood,False,False,False,0.0,0.0
+S839737,North Carolina,2019-06-29,Thunderstorm Wind,False,False,True,0.0,0.873046875
+S839779,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.22265625
+S839900,North Carolina,2019-06-07,Flash Flood,False,False,False,0.0,0.0
+S840243,North Carolina,2019-08-09,Hail,False,False,False,0.0,0.0
+S840737,Tennessee,2019-06-28,Thunderstorm Wind,False,False,True,0.0,0.345703125
+S841009,Tennessee,2019-08-20,Thunderstorm Wind,False,False,True,0.0,0.71484375
+S841184,Iowa,2019-07-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S841270,North Carolina,2019-06-28,Lightning,False,False,True,0.0,0.005859375
+S841369,North Carolina,2019-07-01,Thunderstorm Wind,False,False,False,0.0,0.0
+S841419,Tennessee,2019-06-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S841443,Iowa,2019-07-20,Tornado,False,False,True,0.0,0.05859375
+S841676,Tennessee,2019-06-17,Flood,False,False,False,0.0,0.0
+S841959,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.4736328125
+S841994,North Carolina,2019-06-22,Thunderstorm Wind,False,False,True,0.0,0.7822265625
+S842121,North Carolina,2019-06-23,Thunderstorm Wind,True,False,True,0.057128906249999764,0.728515625
+S842162,North Carolina,2019-06-24,Thunderstorm Wind,True,False,True,0.13517252604166516,0.67578125
+S842277,Iowa,2019-06-21,Thunderstorm Wind,True,False,True,0.2172037760416685,0.794921875
+S842355,Iowa,2019-06-25,Hail,False,False,True,0.0,0.142578125
+S842399,Iowa,2019-06-27,Thunderstorm Wind,False,False,True,0.0,0.1337890625
+S842779,Iowa,2019-07-01,Hail,False,False,True,0.0,0.4619140625
+S842784,Iowa,2019-07-03,Hail,False,False,True,0.0,0.4775390625
+S842831,Iowa,2019-06-30,Thunderstorm Wind,False,False,True,0.0,0.19140625
+S843230,Iowa,2019-07-19,Thunderstorm Wind,False,False,True,0.0,0.232421875
+S843350,Iowa,2019-07-20,Thunderstorm Wind,False,False,True,0.0,0.373046875
+S843724,Tennessee,2019-07-01,Hail,False,False,True,0.0,0.31640625
+S843743,North Carolina,2019-07-22,Lightning,False,False,False,0.0,0.0
+S843752,North Carolina,2019-07-02,Lightning,False,False,False,0.0,0.0
+S844393,North Carolina,2019-07-07,Thunderstorm Wind,False,False,False,0.0,0.0
+S844617,North Carolina,2019-07-02,Thunderstorm Wind,False,False,True,0.0,0.8193359375
+S844636,North Carolina,2019-07-04,Thunderstorm Wind,False,False,True,0.0,0.640625
+S844663,North Carolina,2019-07-15,Thunderstorm Wind,False,False,True,0.0,0.8115234375
+S845380,North Carolina,2019-07-04,Thunderstorm Wind,False,False,False,0.0,0.0
+S845394,North Carolina,2019-07-30,Lightning,False,False,True,0.0,0.5625
+S845395,North Carolina,2019-07-29,Thunderstorm Wind,False,False,True,0.0,0.55078125
+S845840,North Carolina,2019-07-03,Flash Flood,False,False,True,0.0,0.146484375
+S845947,North Carolina,2019-07-08,Thunderstorm Wind,False,False,True,0.0,0.0
+S845960,North Carolina,2019-07-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S845995,Tennessee,2019-07-22,Flood,False,False,True,0.0,0.7705078125
+S846065,Iowa,2019-08-14,Funnel Cloud,False,False,True,0.0,0.84375
+S846501,Iowa,2019-07-14,Thunderstorm Wind,False,False,True,0.0,0.1279296875
+S846568,North Carolina,2019-09-06,Flash Flood,False,False,True,0.0,0.0078125
+S846876,Iowa,2019-07-10,Tornado,False,False,True,0.0,0.6953125
+S847186,North Carolina,2019-08-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S847272,Iowa,2019-08-13,Thunderstorm Wind,False,False,True,0.0,0.2880859375
+S847622,North Carolina,2019-07-22,Thunderstorm Wind,False,False,False,0.0,0.0
+S847667,North Carolina,2019-07-23,Thunderstorm Wind,False,False,False,0.0,0.0
+S847688,Tennessee,2019-08-18,Hail,False,False,True,0.0,0.802734375
+S847775,Iowa,2019-08-05,Hail,False,False,True,0.0,0.2060546875
+S847970,North Carolina,2019-07-20,Hail,False,False,True,0.0,0.0224609375
+S848043,Iowa,2019-07-20,Thunderstorm Wind,False,False,True,0.0,0.5
+S848127,Iowa,2019-07-20,Thunderstorm Wind,False,False,True,0.0,0.462890625
+S848233,Iowa,2019-07-29,Thunderstorm Wind,False,False,True,0.0,0.4931640625
+S848269,North Carolina,2019-08-01,Thunderstorm Wind,False,False,False,0.0,0.0
+S848532,Iowa,2019-08-03,Hail,False,False,True,0.0,0.0048828125
+S848615,North Carolina,2019-08-04,Thunderstorm Wind,False,False,False,0.0,0.0
+S848711,North Carolina,2019-08-13,Thunderstorm Wind,False,False,False,0.0,0.0
+S848827,Tennessee,2019-08-09,Tornado,False,True,True,0.0,0.65625
+S848917,Iowa,2019-08-14,Thunderstorm Wind,False,False,True,0.0,0.0615234375
+S848919,Iowa,2019-08-17,Hail,False,False,True,0.0,0.041015625
+S849045,Iowa,2019-08-18,Heavy Rain,False,False,True,0.0,0.0498046875
+S849404,Iowa,2019-08-20,Thunderstorm Wind,True,False,True,0.20203993055555497,0.681640625
+S849415,Iowa,2019-08-18,Hail,False,False,True,0.0,0.7978515625
+S849501,North Carolina,2019-08-08,Thunderstorm Wind,False,False,True,0.0,0.65625
+S849688,North Carolina,2019-08-01,Thunderstorm Wind,False,False,True,0.0,0.615234375
+S849704,North Carolina,2019-08-03,Thunderstorm Wind,False,False,True,0.0,0.6474609375
+S849844,North Carolina,2019-08-14,Thunderstorm Wind,False,False,True,0.0,0.283203125
+S849856,North Carolina,2019-08-14,Thunderstorm Wind,True,False,True,0.027099609374997065,0.87109375
+S849871,North Carolina,2019-08-24,Thunderstorm Wind,False,False,True,0.0,0.763671875
+S849876,North Carolina,2019-08-20,Thunderstorm Wind,False,False,False,0.0,0.0
+S850151,Tennessee,2019-08-27,Thunderstorm Wind,True,False,True,0.3173828124999958,0.9638671875
+S850820,Iowa,2019-08-12,Funnel Cloud,False,False,True,0.0,0.8193359375
+S850854,Iowa,2019-09-10,Thunderstorm Wind,False,False,True,0.0,0.4609375
+S850948,Iowa,2019-08-08,Hail,False,False,True,0.0,0.740234375
+S851469,Tennessee,2019-04-14,Tornado,False,False,True,0.0,0.3740234375
+S851474,Tennessee,2019-08-04,Thunderstorm Wind,False,False,True,0.0,0.3173828125
+S851491,Tennessee,2019-08-14,Thunderstorm Wind,False,False,True,0.0,0.3056640625
+S851584,North Carolina,2019-08-08,Thunderstorm Wind,False,False,False,0.0,0.0
+S851684,Iowa,2019-08-10,Tornado,False,False,True,0.0,0.3876953125
+S851705,North Carolina,2019-08-09,Thunderstorm Wind,False,False,False,0.0,0.0
+S851740,North Carolina,2019-08-13,Thunderstorm Wind,False,False,False,0.0,0.0
+S851835,Iowa,2019-08-18,Thunderstorm Wind,False,False,True,0.0,0.4306640625
+S851858,Iowa,2019-08-12,Funnel Cloud,False,False,True,0.0,0.5625
+S851901,North Carolina,2019-08-05,Flash Flood,False,False,False,0.0,0.0
+S851952,North Carolina,2019-08-15,Thunderstorm Wind,False,False,False,0.0,0.0
+S852132,North Carolina,2019-08-19,Thunderstorm Wind,False,False,False,0.0,0.0
+S852507,North Carolina,2019-08-01,Hail,False,False,True,0.0,0.19921875
+S852981,North Carolina,2019-08-19,Thunderstorm Wind,False,False,False,0.0,0.0
+S853177,North Carolina,2019-08-17,Thunderstorm Wind,True,False,True,0.09285481770833069,0.150390625
+S853187,Iowa,2019-08-26,Hail,False,False,True,0.0,0.3681640625
+S853415,North Carolina,2019-08-18,Hail,False,False,True,0.0,0.3125
+S853709,Iowa,2019-08-17,Thunderstorm Wind,False,False,True,0.0,0.1640625
+S853941,North Carolina,2019-08-02,Thunderstorm Wind,False,False,False,0.0,0.0
+S854006,North Carolina,2019-08-13,Thunderstorm Wind,False,False,False,0.0,0.0
+S854221,Iowa,2019-08-20,Thunderstorm Wind,False,False,True,0.0,0.126953125
+S854234,Tennessee,2019-08-27,Thunderstorm Wind,False,False,True,0.0,0.6484375
+S854432,North Carolina,2019-08-19,Thunderstorm Wind,False,False,True,0.0,0.228515625
+S854875,Tennessee,2019-08-13,Thunderstorm Wind,False,False,True,0.0,0.8203125
+S855359,Iowa,2019-09-12,Tornado,False,False,True,0.0,0.5458984375
+S855374,Iowa,2019-09-19,Flash Flood,False,False,True,0.0,0.48828125
+S855399,Iowa,2019-09-03,Thunderstorm Wind,False,False,True,0.0,0.302734375
+S855443,Tennessee,2019-09-25,Thunderstorm Wind,False,False,True,0.0,0.75
+S855677,Iowa,2019-09-14,Hail,False,False,True,0.0,0.90625
+S855756,Iowa,2019-09-18,Thunderstorm Wind,False,False,True,0.0,0.8369140625
+S855796,Iowa,2019-09-25,Thunderstorm Wind,False,False,True,0.0,0.169921875
+S855995,Iowa,2019-09-03,Thunderstorm Wind,False,False,True,0.0,0.0546875
+S856108,Iowa,2019-09-15,Flood,False,False,True,0.0,0.1875
+S856174,North Carolina,2019-09-27,Thunderstorm Wind,False,False,True,0.0,0.58984375
+S856580,North Carolina,2019-09-06,Heavy Rain,False,False,False,0.0,0.0
+S856586,North Carolina,2019-09-07,Heavy Rain,False,False,False,0.0,0.0
+S856834,North Carolina,2019-09-13,Thunderstorm Wind,False,False,True,0.0,0.353515625
+S856840,North Carolina,2019-09-05,Tornado,False,False,True,0.0,0.0234375
+S856911,North Carolina,2019-09-19,Thunderstorm Wind,False,False,True,0.0,0.9423828125
+S857079,Iowa,2019-09-13,Thunderstorm Wind,False,False,True,0.0,0.103515625
+S857096,Iowa,2019-09-01,Lightning,False,False,True,0.0,0.4423828125
+S857168,North Carolina,2019-09-13,Thunderstorm Wind,False,False,False,0.0,0.0
+S857225,Iowa,2019-09-27,Hail,False,False,True,0.0,0.396484375
+S857334,North Carolina,2019-09-14,Thunderstorm Wind,False,False,True,0.0,0.15625
+S857372,North Carolina,2019-09-05,Tornado,False,False,True,0.0,0.1787109375
+S857832,Iowa,2019-09-19,Flash Flood,False,False,True,0.0,0.9375
+S857929,North Carolina,2019-09-08,Thunderstorm Wind,False,False,False,0.0,0.0
+S858186,Iowa,2019-09-24,Tornado,False,False,True,0.0,0.806640625
